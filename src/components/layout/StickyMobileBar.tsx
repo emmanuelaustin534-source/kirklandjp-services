@@ -1,8 +1,18 @@
+"use client";
+
 import { ArrowUpRight, Phone } from "lucide-react";
+import { usePathname } from "next/navigation";
 import { site } from "@/data/site";
+
+/** Pages where the sticky Call and Book Now bar is hidden. */
+const HIDDEN_ON = ["/"];
 
 /** Sticky Call and Book Now bar. Phones only (hidden from 768px up). */
 export function StickyMobileBar() {
+  const pathname = usePathname();
+
+  if (HIDDEN_ON.includes(pathname)) return null;
+
   return (
     <div className="fixed inset-x-0 bottom-0 z-[90] border-t border-line bg-ink/92 px-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] pt-3 backdrop-blur-xl md:hidden">
       <div className="mx-auto grid max-w-md grid-cols-2 gap-3">

@@ -11,7 +11,9 @@ import { site } from "@/data/site";
 function FooterColumn({ title, children }: { title: string; children: React.ReactNode }) {
   return (
     <div>
-      <h2 className="font-sans text-xs font-medium uppercase tracking-[0.25em] text-gold-500">{title}</h2>
+      <h2 className="font-sans text-xs font-medium uppercase tracking-[0.25em] text-gold-500">
+        {title}
+      </h2>
       <ul className="mt-5 space-y-3 text-sm text-muted">{children}</ul>
     </div>
   );
@@ -31,7 +33,7 @@ export function Footer() {
   const year = new Date().getFullYear();
 
   return (
-    <footer className="grain relative border-t border-line bg-rich pb-28 pt-16 md:pb-10 lg:pt-24">
+    <footer className="grain relative border-t border-line bg-rich pb-10 pt-16 lg:pt-24">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-10">
         <div className="grid gap-12 lg:grid-cols-12">
           <div className="lg:col-span-4">
@@ -132,7 +134,10 @@ export function Footer() {
           <ul className="flex flex-wrap gap-6">
             {legalLinks.map((link) => (
               <li key={link.href}>
-                <Link href={link.href} className="link-underline transition-colors hover:text-gold-300">
+                <Link
+                  href={link.href}
+                  className="link-underline transition-colors hover:text-gold-300"
+                >
                   {link.label}
                 </Link>
               </li>

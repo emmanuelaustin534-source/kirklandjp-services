@@ -28,7 +28,7 @@ export function BackToTop() {
           type="button"
           onClick={toTop}
           aria-label="Back to top"
-          className="fixed bottom-24 right-4 z-[70] inline-flex h-11 w-11 items-center justify-center rounded-full border border-gold-500/40 bg-charcoal/90 text-gold-300 backdrop-blur transition hover:border-gold-300 hover:bg-raised md:bottom-8 md:right-8"
+          className="fixed bottom-6 right-4 z-[70] inline-flex h-11 w-11 items-center justify-center rounded-full border border-gold-500/40 bg-charcoal/90 text-gold-300 backdrop-blur transition hover:border-gold-300 hover:bg-raised md:bottom-8 md:right-8"
           initial={{ opacity: 0, y: 16 }}
           animate={{ opacity: 1, y: 0 }}
           exit={{ opacity: 0, y: 16 }}

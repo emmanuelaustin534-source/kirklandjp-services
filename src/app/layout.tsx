@@ -7,7 +7,6 @@ import { Footer } from "@/components/layout/Footer";
 import { Navbar } from "@/components/layout/Navbar";
 import { Preloader } from "@/components/layout/Preloader";
 import { ScrollProgress } from "@/components/layout/ScrollProgress";
-import { StickyMobileBar } from "@/components/layout/StickyMobileBar";
 import { SmoothScroll } from "@/components/providers/SmoothScroll";
 import { ToastProvider } from "@/components/providers/ToastProvider";
 import { JsonLd } from "@/components/seo/JsonLd";
@@ -95,7 +94,6 @@ export default function RootLayout({ children }: { children: ReactNode }) {
               {children}
             </main>
             <Footer />
-            <StickyMobileBar />
             <BackToTop />
             <CursorLabel />
           </ToastProvider>
