@@ -18,7 +18,8 @@ import { cn } from "@/lib/utils";
 export function Testimonials() {
   const reduced = useReducedMotion();
   const plugins = useMemo(
-    () => (reduced ? [] : [Autoplay({ delay: 6500, stopOnInteraction: true, stopOnMouseEnter: true })]),
+    () =>
+      reduced ? [] : [Autoplay({ delay: 6500, stopOnInteraction: true, stopOnMouseEnter: true })],
     [reduced],
   );
   const [viewport, api] = useEmblaCarousel({ loop: true, align: "start" }, plugins);
@@ -49,11 +50,16 @@ export function Testimonials() {
           align="center"
         />
 
-        <div className="mx-auto mt-14 grid max-w-6xl items-center gap-10 lg:grid-cols-[1.1fr_0.9fr]">
-          <Reveal>
-            <div className="relative rounded-3xl border border-line bg-charcoal p-8 sm:p-12">
+        <div className="mx-auto mt-14 grid max-w-6xl items-center gap-10 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,0.9fr)]">
+          <Reveal className="min-w-0">
+            <div className="relative min-w-0 rounded-3xl border border-line bg-charcoal p-8 sm:p-12">
               <Quote className="h-12 w-12 text-gold-500" aria-hidden="true" strokeWidth={1.25} />
-              <div ref={viewport} className="mt-6 overflow-hidden" aria-roledescription="carousel" aria-label="Customer reviews">
+              <div
+                ref={viewport}
+                className="mt-6 min-w-0 overflow-hidden"
+                aria-roledescription="carousel"
+                aria-label="Customer reviews"
+              >
                 <div className="flex">
                   {testimonials.map((item, index) => (
                     <figure
@@ -87,7 +93,9 @@ export function Testimonials() {
                       aria-current={selected === index}
                       className={cn(
                         "h-1.5 rounded-full transition-all duration-500",
-                        selected === index ? "w-10 bg-gold-500" : "w-4 bg-white/20 hover:bg-white/40",
+                        selected === index
+                          ? "w-10 bg-gold-500"
+                          : "w-4 bg-white/20 hover:bg-white/40",
                       )}
                     />
                   ))}
@@ -115,7 +123,7 @@ export function Testimonials() {
           </Reveal>
 
           {videoTestimonial.enabled && (
-            <Reveal delay={0.1}>
+            <Reveal delay={0.1} className="min-w-0">
               <PlayCard
                 posterId="testimonial-poster"
                 videoId={videoTestimonial.mediaId}
