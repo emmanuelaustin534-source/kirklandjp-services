@@ -2,7 +2,7 @@
  * THE ONE FILE FOR ALL MEDIA.
  *
  * Every photo and video on the website is defined here. Components never hardcode a file path.
- * - `src` can be a local path (for example "/videos/hero.mp4") or a full external URL
+ * - `src` can be a local path (for example     "/videos/hero-mobile.mp4",) or a full external URL
  *   (for example "https://res.cloudinary.com/.../hero.mp4").
  * - If a file is missing, the site shows a stylish placeholder instead, so it always looks finished.
  * - Open http://localhost:3000/dev/media while running "npm run dev" to see which files are
@@ -508,18 +508,90 @@ export const media = {
   ),
 
   // ---------------------------------------------------------------- GALLERY PHOTOS
-  "gallery-01": image("gallery-01", "/images/gallery-01.jpg", "A black luxury sedan at dusk", "Fleet hero shot at dusk.", "Gallery"),
-  "gallery-02": image("gallery-02", "/images/gallery-02.jpg", "A chauffeur opening a rear door", "A door opening.", "Gallery"),
-  "gallery-03": image("gallery-03", "/images/gallery-03.jpg", "Luggage loaded into the trunk", "Luggage loading.", "Gallery"),
-  "gallery-04": image("gallery-04", "/images/gallery-04.jpg", "An airport arrival at night", "Airport arrival.", "Gallery"),
-  "gallery-05": image("gallery-05", "/images/gallery-05.jpg", "City lights through a car window", "City lights through a car window.", "Gallery"),
-  "gallery-06": image("gallery-06", "/images/gallery-06.jpg", "Luxury SUV outside a hotel", "SUV at a hotel entrance.", "Gallery"),
-  "gallery-07": image("gallery-07", "/images/gallery-07.jpg", "Executive Sprinter at an event", "Sprinter at an event.", "Gallery"),
-  "gallery-08": image("gallery-08", "/images/gallery-08.jpg", "A formal evening arrival", "Gala or wedding arrival.", "Gallery"),
-  "gallery-09": image("gallery-09", "/images/gallery-09.jpg", "Interior of a premium sedan", "Interior detail.", "Gallery"),
-  "gallery-10": image("gallery-10", "/images/gallery-10.jpg", "A terminal curb at dusk", "Terminal curb at dusk.", "Gallery"),
-  "gallery-11": image("gallery-11", "/images/gallery-11.jpg", "A chauffeur in a suit", "Chauffeur portrait.", "Gallery"),
-  "gallery-12": image("gallery-12", "/images/gallery-12.jpg", "Wheel and grille detail", "Detail shot.", "Gallery"),
+  "gallery-01": image(
+    "gallery-01",
+    "/images/gallery-01.jpg",
+    "A black luxury sedan at dusk",
+    "Fleet hero shot at dusk.",
+    "Gallery",
+  ),
+  "gallery-02": image(
+    "gallery-02",
+    "/images/gallery-02.jpg",
+    "A chauffeur opening a rear door",
+    "A door opening.",
+    "Gallery",
+  ),
+  "gallery-03": image(
+    "gallery-03",
+    "/images/gallery-03.jpg",
+    "Luggage loaded into the trunk",
+    "Luggage loading.",
+    "Gallery",
+  ),
+  "gallery-04": image(
+    "gallery-04",
+    "/images/gallery-04.jpg",
+    "An airport arrival at night",
+    "Airport arrival.",
+    "Gallery",
+  ),
+  "gallery-05": image(
+    "gallery-05",
+    "/images/gallery-05.jpg",
+    "City lights through a car window",
+    "City lights through a car window.",
+    "Gallery",
+  ),
+  "gallery-06": image(
+    "gallery-06",
+    "/images/gallery-06.jpg",
+    "Luxury SUV outside a hotel",
+    "SUV at a hotel entrance.",
+    "Gallery",
+  ),
+  "gallery-07": image(
+    "gallery-07",
+    "/images/gallery-07.jpg",
+    "Executive Sprinter at an event",
+    "Sprinter at an event.",
+    "Gallery",
+  ),
+  "gallery-08": image(
+    "gallery-08",
+    "/images/gallery-08.jpg",
+    "A formal evening arrival",
+    "Gala or wedding arrival.",
+    "Gallery",
+  ),
+  "gallery-09": image(
+    "gallery-09",
+    "/images/gallery-09.jpg",
+    "Interior of a premium sedan",
+    "Interior detail.",
+    "Gallery",
+  ),
+  "gallery-10": image(
+    "gallery-10",
+    "/images/gallery-10.jpg",
+    "A terminal curb at dusk",
+    "Terminal curb at dusk.",
+    "Gallery",
+  ),
+  "gallery-11": image(
+    "gallery-11",
+    "/images/gallery-11.jpg",
+    "A chauffeur in a suit",
+    "Chauffeur portrait.",
+    "Gallery",
+  ),
+  "gallery-12": image(
+    "gallery-12",
+    "/images/gallery-12.jpg",
+    "Wheel and grille detail",
+    "Detail shot.",
+    "Gallery",
+  ),
 
   // ---------------------------------------------------------------- SOCIAL + LOGO
   "og-default": image(
@@ -557,7 +629,12 @@ export function getMedia(id: MediaId): MediaSlot {
 export const mediaList: MediaSlot[] = Object.values(media);
 
 /** Every distinct file the site expects, including posters that are not slots themselves. */
-export function expectedFiles(): { path: string; kind: MediaType; slotId: string; slot: MediaSlot }[] {
+export function expectedFiles(): {
+  path: string;
+  kind: MediaType;
+  slotId: string;
+  slot: MediaSlot;
+}[] {
   const seen = new Set<string>();
   const out: { path: string; kind: MediaType; slotId: string; slot: MediaSlot }[] = [];
   const add = (path: string | undefined, kind: MediaType, slot: MediaSlot) => {
