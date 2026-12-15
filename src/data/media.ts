@@ -2,7 +2,7 @@
  * THE ONE FILE FOR ALL MEDIA.
  *
  * Every photo and video on the website is defined here. Components never hardcode a file path.
- * - `src` can be a local path (for example     "/videos/hero-mobile.mp4",) or a full external URL
+ * - `src` can be a local path (for example     "/videos/hero.mp4",) or a full external URL
  *   (for example "https://res.cloudinary.com/.../hero.mp4").
  * - If a file is missing, the site shows a stylish placeholder instead, so it always looks finished.
  * - Open http://localhost:3000/dev/media while running "npm run dev" to see which files are
