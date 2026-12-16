@@ -36,7 +36,7 @@ export const testimonials: Testimonial[] = [
 
 /** Optional video testimonial slot. Shows a placeholder until the client adds a clip. */
 export const videoTestimonial: { enabled: boolean; mediaId: MediaId; caption: string } = {
-  enabled: true,
+  enabled: false,
   mediaId: "testimonial-video",
   caption: "Video testimonial placeholder", // OWNER_TO_CONFIRM
 };

@@ -50,7 +50,14 @@ export function Testimonials() {
           align="center"
         />
 
-        <div className="mx-auto mt-14 grid max-w-6xl items-center gap-10 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,0.9fr)]">
+        <div
+          className={cn(
+            "mx-auto mt-14 grid items-center gap-10",
+            videoTestimonial.enabled
+              ? "max-w-6xl lg:grid-cols-[minmax(0,1.1fr)_minmax(0,0.9fr)]"
+              : "max-w-3xl",
+          )}
+        >
           <Reveal className="min-w-0">
             <div className="relative min-w-0 rounded-3xl border border-line bg-charcoal p-8 sm:p-12">
               <Quote className="h-12 w-12 text-gold-500" aria-hidden="true" strokeWidth={1.25} />

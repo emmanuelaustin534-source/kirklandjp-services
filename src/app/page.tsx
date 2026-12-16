@@ -1,5 +1,4 @@
 import { AirportsSection } from "@/components/home/AirportsSection";
-import { CinematicBand } from "@/components/home/CinematicBand";
 import { FleetShowcase } from "@/components/home/FleetShowcase";
 import { GalleryPreview } from "@/components/home/GalleryPreview";
 import { HeroSection } from "@/components/home/HeroSection";
@@ -20,7 +19,6 @@ export default function HomePage() {
       <HowItWorks />
       <ServicesSection />
       <FleetShowcase />
-      <CinematicBand />
       <AirportsSection />
       <GalleryPreview />
       <WhyChooseUs />
