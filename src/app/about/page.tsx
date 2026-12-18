@@ -13,6 +13,7 @@ import { SectionHeading } from "@/components/ui/SectionHeading";
 import { site } from "@/data/site";
 import { airportItems, contactItem, reviewsItem, serviceItems } from "@/lib/related";
 import { buildMetadata } from "@/lib/seo";
+import { WhoWeAre } from "@/components/sections/WhoWeAre";
 
 export const metadata: Metadata = buildMetadata({
   title: "About Us",
@@ -52,27 +53,7 @@ export default function AboutPage() {
         actions={<BookButton size="lg" />}
       />
 
-      <Section tone="rich" glow="top" labelledBy="mission-heading">
-        <Container>
-          <div className="grid gap-14 lg:grid-cols-2">
-            <SectionHeading
-              id="mission-heading"
-              eyebrow="Our mission"
-              title="Make every ride calm, elegant and on time"
-              highlight="on time"
-              text="We want every guest to start and finish a journey without stress. That means a professional chauffeur, a clean vehicle and a pickup you can count on."
-            />
-            <MaskReveal className="aspect-[4/3] rounded-2xl border border-line">
-              <MediaSlot
-                id="about-2"
-                overlay="soft"
-                className="h-full w-full"
-                sizes="(min-width: 1024px) 50vw, 100vw"
-              />
-            </MaskReveal>
-          </div>
-        </Container>
-      </Section>
+      <WhoWeAre withImage />
 
       <Section tone="ink" labelledBy="promise-heading">
         <Container>

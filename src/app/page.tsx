@@ -10,12 +10,14 @@ import { WhyChooseUs } from "@/components/home/WhyChooseUs";
 import { CtaBand } from "@/components/sections/CtaBand";
 import { FaqSection } from "@/components/sections/FaqSection";
 import { getFaqs, homeFaqIds } from "@/data/faqs";
+import { WhoWeAre } from "@/components/sections/WhoWeAre";
 
 export default function HomePage() {
   return (
     <>
       <HeroSection />
       <TrustStrip />
+      <WhoWeAre showLink tone="ink" />
       <HowItWorks />
       <ServicesSection />
       <FleetShowcase />
