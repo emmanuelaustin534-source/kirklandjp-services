@@ -1,6 +1,6 @@
 import type { MediaId } from "@/data/media";
 
-export type AirportSlug = "lax" | "vny" | "sna" | "lgb" | "bur" | "san" | "psp";
+export type AirportSlug = "lax" | "vny" | "sna" | "lgb" | "bur" | "san" | "psp" | "ont";
 
 export interface Airport {
   slug: AirportSlug;
@@ -129,6 +129,20 @@ export const airports: Airport[] = [
       "Palm Springs International Airport (PSP) is your gateway to the desert. A private chauffeur makes the arrival easy, whatever the occasion.",
     destinations: ["Palm Springs", "Palm Desert", "Indian Wells", "La Quinta"],
     neighbours: ["sna", "lax", "san"],
+  },
+  {
+    slug: "ont",
+    code: "ONT",
+    name: "Ontario International Airport",
+    city: "Ontario",
+    photoId: "airport-ont",
+    metaTitle: "Ontario Airport (ONT) Chauffeur Transfers - Inland Empire",
+    metaDescription:
+      "Private chauffeur transfers to and from Ontario International Airport (ONT). Punctual pickups, professional drivers and luxury vehicles.",
+    intro:
+      "Travel to and from Ontario International Airport (ONT) with a private chauffeur. We handle the drive so you can arrive calm and on time.", // OWNER_TO_CONFIRM
+    destinations: ["Rancho Cucamonga", "Riverside", "Pomona", "Downtown Los Angeles"], // OWNER_TO_CONFIRM
+    neighbours: ["lax", "sna", "lgb"],
   },
 ];
 

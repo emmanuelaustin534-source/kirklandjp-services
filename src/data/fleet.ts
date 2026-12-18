@@ -1,6 +1,6 @@
 import type { MediaId } from "@/data/media";
 
-export type VehicleSlug = "premium-sedan" | "luxury-suv" | "executive-sprinter";
+export type VehicleSlug = "premium-sedan" | "luxury-suv";
 
 export interface Vehicle {
   slug: VehicleSlug;
@@ -86,35 +86,6 @@ export const fleet: Vehicle[] = [
     metaTitle: "Luxury SUV Chauffeur Service",
     metaDescription:
       "Book the Luxury SUV with a professional chauffeur. 6 passengers, 6 pieces of luggage. Spacious and comfortable for families or groups.",
-  },
-  {
-    slug: "executive-sprinter",
-    name: "Executive Sprinter",
-    model: "Mercedes Sprinter",
-    summary: "Perfect for larger groups and events.",
-    passengers: 12,
-    luggage: 12,
-    intro:
-      "The Mercedes Sprinter moves larger groups together. It suits events, team travel and group airport arrivals.",
-    bestFor: ["Larger groups", "Events and special occasions", "Team and corporate travel"],
-    features: [
-      "Licensed vehicle",
-      "Professional chauffeur",
-      "Seating for up to 12 passengers",
-      "Room for 12 pieces of luggage",
-    ],
-    services: ["airport-transfers", "corporate-travel", "events-special-occasions"],
-    coverId: "fleet-executive-sprinter-cover",
-    videoId: "fleet-executive-sprinter",
-    galleryIds: [
-      "fleet-executive-sprinter-1",
-      "fleet-executive-sprinter-2",
-      "fleet-executive-sprinter-3",
-      "fleet-executive-sprinter-4",
-    ],
-    metaTitle: "Executive Sprinter - Mercedes Sprinter Group Transport",
-    metaDescription:
-      "Book the Executive Sprinter (Mercedes Sprinter) for groups and events. 12 passengers, 12 pieces of luggage, professional chauffeur.",
   },
 ];
 

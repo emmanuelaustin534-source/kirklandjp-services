@@ -47,7 +47,10 @@ function HorizontalFleet() {
 
   return (
     <div ref={section} className="relative flex h-svh items-center overflow-hidden">
-      <div ref={track} className="flex w-max items-center gap-8 pl-[max(2.5rem,calc((100vw-80rem)/2+2.5rem))] pr-[10vw] will-change-transform">
+      <div
+        ref={track}
+        className="flex w-max items-center gap-8 pl-[max(2.5rem,calc((100vw-80rem)/2+2.5rem))] pr-[10vw] will-change-transform"
+      >
         <div className="w-[30rem] shrink-0 pr-6">
           <SectionHeading
             id="fleet-heading"
@@ -82,10 +85,13 @@ function StackedFleet() {
         highlight="Your Way"
         text={fleetHeading.text}
       />
-      <ul className="mt-12 grid gap-6 lg:grid-cols-3">
+      <ul className="mt-12 grid gap-6 lg:grid-cols-2">
         {fleet.map((vehicle, index) => (
           <Reveal as="li" key={vehicle.slug} delay={index * 0.08}>
-            <VehicleCard vehicle={vehicle} className="aspect-[4/5] sm:aspect-[16/10] lg:aspect-[3/4]" />
+            <VehicleCard
+              vehicle={vehicle}
+              className="aspect-[4/5] sm:aspect-[16/10] lg:aspect-[3/4]"
+            />
           </Reveal>
         ))}
       </ul>
@@ -100,7 +106,10 @@ export function FleetShowcase() {
 
   return (
     <section aria-labelledby="fleet-heading" className="grain relative overflow-x-clip bg-ink">
-      <div aria-hidden="true" className="glow-gold pointer-events-none absolute right-0 top-1/2 h-[36rem] w-[36rem] max-w-full -translate-y-1/2 opacity-60" />
+      <div
+        aria-hidden="true"
+        className="glow-gold pointer-events-none absolute right-0 top-1/2 h-[36rem] w-[36rem] max-w-full -translate-y-1/2 opacity-60"
+      />
       <div className="relative z-[2]">{pinned ? <HorizontalFleet /> : <StackedFleet />}</div>
     </section>
   );

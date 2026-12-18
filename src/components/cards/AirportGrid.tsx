@@ -11,10 +11,11 @@ const layout: { slug: string; className: string }[] = [
   { slug: "lax", className: "sm:col-span-2 lg:col-span-5 h-[22rem] lg:h-[26rem]" },
   { slug: "vny", className: "lg:col-span-4 h-[18rem] lg:h-[26rem]" },
   { slug: "sna", className: "lg:col-span-3 h-[18rem] lg:h-[26rem]" },
-  { slug: "lgb", className: "lg:col-span-3 h-[18rem] lg:h-[22rem]" },
-  { slug: "bur", className: "lg:col-span-3 h-[18rem] lg:h-[22rem]" },
-  { slug: "san", className: "lg:col-span-3 h-[18rem] lg:h-[22rem]" },
-  { slug: "psp", className: "lg:col-span-3 h-[18rem] lg:h-[22rem]" },
+  { slug: "lgb", className: "lg:col-span-4 h-[18rem] lg:h-[22rem]" },
+  { slug: "bur", className: "lg:col-span-4 h-[18rem] lg:h-[22rem]" },
+  { slug: "san", className: "lg:col-span-4 h-[18rem] lg:h-[22rem]" },
+  { slug: "psp", className: "lg:col-span-6 h-[18rem] lg:h-[22rem]" },
+  { slug: "ont", className: "sm:col-span-2 lg:col-span-6 h-[18rem] lg:h-[22rem]" },
 ];
 
 export function AirportGrid() {

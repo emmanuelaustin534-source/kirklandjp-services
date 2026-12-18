@@ -269,14 +269,6 @@ export const media = {
     "SUV driving or arriving at dusk.",
     "Fleet: Luxury SUV (hover preview, page hero)",
   ),
-  "fleet-executive-sprinter": video(
-    "fleet-executive-sprinter",
-    "/videos/fleet-executive-sprinter.mp4",
-    "/images/fleet-executive-sprinter-cover.jpg",
-    "Executive Sprinter driving at dusk",
-    "Mercedes Sprinter arriving at an event at dusk.",
-    "Fleet: Executive Sprinter (hover preview, page hero)",
-  ),
 
   "fleet-premium-sedan-cover": image(
     "fleet-premium-sedan-cover",
@@ -357,34 +349,6 @@ export const media = {
     "Vehicle from the front three-quarter angle, dark or dusk lighting.",
     "Fleet: Executive Sprinter cover (cards, page hero poster)",
   ),
-  "fleet-executive-sprinter-1": image(
-    "fleet-executive-sprinter-1",
-    "/images/fleet-executive-sprinter-1.jpg",
-    "Executive Sprinter side view",
-    "Side view.",
-    "Fleet: Executive Sprinter gallery",
-  ),
-  "fleet-executive-sprinter-2": image(
-    "fleet-executive-sprinter-2",
-    "/images/fleet-executive-sprinter-2.jpg",
-    "Executive Sprinter interior",
-    "Interior, group seating.",
-    "Fleet: Executive Sprinter gallery",
-  ),
-  "fleet-executive-sprinter-3": image(
-    "fleet-executive-sprinter-3",
-    "/images/fleet-executive-sprinter-3.jpg",
-    "Executive Sprinter detail",
-    "Detail shot: wheel, grille or seats.",
-    "Fleet: Executive Sprinter gallery",
-  ),
-  "fleet-executive-sprinter-4": image(
-    "fleet-executive-sprinter-4",
-    "/images/fleet-executive-sprinter-4.jpg",
-    "Executive Sprinter group arrival",
-    "A group arriving or boarding.",
-    "Fleet: Executive Sprinter gallery",
-  ),
 
   // ---------------------------------------------------------------- AIRPORTS
   "airport-ambient": video(
@@ -444,6 +408,13 @@ export const media = {
     "Palm Springs International Airport (PSP) terminal",
     "The Palm Springs terminal with mountains, golden hour or dusk.",
     "Airports grid, PSP page",
+  ),
+  "airport-ont": image(
+    "airport-ont",
+    "/images/airport-ont.jpg",
+    "Ontario International Airport (ONT) terminal",
+    "The Ontario terminal or sign, evening light.",
+    "Airports grid, ONT page",
   ),
 
   // ---------------------------------------------------------------- ABOUT
@@ -553,8 +524,8 @@ export const media = {
   "gallery-07": image(
     "gallery-07",
     "/images/gallery-07.jpg",
-    "Executive Sprinter at an event",
-    "Sprinter at an event.",
+    "A luxury vehicle at an event",
+    "Arrival at an event.",
     "Gallery",
   ),
   "gallery-08": image(

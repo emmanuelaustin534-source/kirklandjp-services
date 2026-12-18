@@ -56,7 +56,7 @@ export const faqs: Faq[] = [
     group: "airports",
     question: "Which airports do you serve?",
     answer:
-      "We provide reliable airport transportation to major California airports: Los Angeles International (LAX), Van Nuys (VNY), John Wayne (SNA), Long Beach (LGB), Hollywood Burbank (BUR), San Diego International (SAN) and Palm Springs International (PSP).",
+      "We provide reliable airport transportation to major California airports: Los Angeles International (LAX), Van Nuys (VNY), John Wayne (SNA), Long Beach (LGB), Hollywood Burbank (BUR), San Diego International (SAN) and Palm Springs International (PSP) and Ontario International (ONT).",
     suggested: false,
   },
   {
@@ -72,17 +72,10 @@ export const faqs: Faq[] = [
     group: "luggage-passengers",
     question: "How many passengers and bags fit in each vehicle?",
     answer:
-      "The Premium Sedan (Mercedes E-Class) seats 3 passengers with 3 pieces of luggage. The Luxury SUV seats 6 with 6 pieces of luggage. The Executive Sprinter (Mercedes Sprinter) seats 12 with 12 pieces of luggage.",
+      "The Premium Sedan (Mercedes E-Class) seats 3 passengers with 3 pieces of luggage. The Luxury SUV seats 6 with 6 pieces of luggage.",
     suggested: false,
   },
-  {
-    id: "larger-groups",
-    group: "luggage-passengers",
-    question: "Which vehicle suits a larger group?",
-    answer:
-      "The Executive Sprinter is perfect for larger groups and events, with room for up to 12 passengers and 12 pieces of luggage.",
-    suggested: false,
-  },
+
   {
     id: "flight-delays",
     group: "delays",
@@ -170,10 +163,13 @@ export const coreFaqIds = [
   "contact-us",
 ] as const;
 
-export const homeFaqIds = ["how-to-book", "which-airports", "passengers-luggage", "pricing"] as const;
+export const homeFaqIds = [
+  "how-to-book",
+  "which-airports",
+  "passengers-luggage",
+  "pricing",
+] as const;
 
 export function getFaqs(ids: readonly string[]): Faq[] {
-  return ids
-    .map((id) => faqs.find((f) => f.id === id))
-    .filter((f): f is Faq => Boolean(f));
+  return ids.map((id) => faqs.find((f) => f.id === id)).filter((f): f is Faq => Boolean(f));
 }

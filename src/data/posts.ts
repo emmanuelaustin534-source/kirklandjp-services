@@ -125,7 +125,7 @@ export const posts: Post[] = [
       {
         heading: "Choose the right vehicle",
         paragraphs: [
-          "The Premium Sedan suits one to three guests. For teams, the Executive Sprinter carries up to 12 passengers.",
+          "The Premium Sedan suits one to three guests. For larger parties, the Luxury SUV seats up to six.",
         ],
       },
     ],
@@ -150,7 +150,7 @@ export const posts: Post[] = [
       {
         heading: "Count your group",
         paragraphs: [
-          "Know how many passengers and how much luggage you have. The Luxury SUV seats 6 and the Executive Sprinter seats up to 12.",
+          "Know how many passengers and how much luggage you have. The Premium Sedan seats 3 and the Luxury SUV seats 6.",
         ],
       },
       {
@@ -168,7 +168,7 @@ export const posts: Post[] = [
     ],
     related: [
       { label: "Events and Special Occasions", href: "/services/events-special-occasions" },
-      { label: "Executive Sprinter", href: "/fleet/executive-sprinter" },
+      { label: "Luxury SUV", href: "/fleet/luxury-suv" },
     ],
   },
 ];

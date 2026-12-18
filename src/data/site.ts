@@ -9,11 +9,11 @@ const DEFAULT_SITE_URL = "http://localhost:3000";
 
 export const site = {
   name: "Kirkland JP Services",
-  tagline: "Luxury Travel with Comfort & Class",
+  tagline: "Elevate Every Arrival Across Southern California.",
   description:
     "Premium airport transfers and private chauffeur service across California. Professional drivers, luxury vehicles and dependable service for every ride.",
   heroText:
-    "Looking for reliable and elegant transportation across California? Kirkland JP Services provides premium airport transfers and private chauffeur service with professional drivers, luxury vehicles, and dependable service for every ride.",
+    "Kirkland JP Services delivers bespoke black-car transfers, hourly charters, and private chauffeuring tailored to discerning travelers. With a curated fleet of executive sedans and luxury SUVs, our poised, attentive chauffeurs ensure seamless, punctual passage, whether moving between major airports or remaining at your disposal for the day, turning travel time into a quiet sanctuary.",
   url: (process.env.NEXT_PUBLIC_SITE_URL || DEFAULT_SITE_URL).replace(/\/+$/, ""),
   bookingUrl: process.env.NEXT_PUBLIC_BOOKING_URL || DEFAULT_BOOKING_URL,
   formspreeId: process.env.NEXT_PUBLIC_FORMSPREE_ID || "",

@@ -33,7 +33,14 @@ export function HeroSection() {
       aria-label="Welcome"
       className="grain relative isolate flex min-h-[100svh] flex-col justify-end overflow-hidden bg-ink"
     >
-      <MediaSlot id="hero" overlay="hero" priority paused={paused} className="absolute inset-0" sizes="100vw" />
+      <MediaSlot
+        id="hero"
+        overlay="hero"
+        priority
+        paused={paused}
+        className="absolute inset-0"
+        sizes="100vw"
+      />
       <div className="glow-gold pointer-events-none absolute -bottom-40 left-1/2 z-[2] h-[34rem] w-[70rem] max-w-full -translate-x-1/2 opacity-70" />
 
       <div className="relative z-[3] mx-auto w-full max-w-7xl px-4 pb-8 pt-[calc(var(--nav-h)+3rem)] sm:px-6 lg:px-10 lg:pb-12">
@@ -49,12 +56,14 @@ export function HeroSection() {
           immediate
           delay={0.2}
           text={site.tagline}
-          highlight={["Comfort", "&", "Class"]}
+          highlight={["Southern", "California"]}
           className="max-w-4xl text-[2.75rem] leading-[1.02] sm:text-7xl lg:text-8xl"
         />
 
         <Reveal delay={0.7}>
-          <p className="mt-6 max-w-2xl text-base leading-relaxed text-ivory/85 sm:text-lg">{site.heroText}</p>
+          <p className="mt-6 max-w-2xl text-base leading-relaxed text-ivory/85 sm:text-lg">
+            {site.heroText}
+          </p>
         </Reveal>
 
         <Reveal delay={0.85} className="mt-8 flex flex-wrap items-center gap-3 sm:gap-4">
@@ -74,15 +83,34 @@ export function HeroSection() {
             <label className="sr-only" htmlFor="hero-pickup">
               Pickup
             </label>
-            <input id="hero-pickup" name="pickup" type="text" placeholder="Pickup" autoComplete="off" className={stripInput} />
+            <input
+              id="hero-pickup"
+              name="pickup"
+              type="text"
+              placeholder="Pickup"
+              autoComplete="off"
+              className={stripInput}
+            />
             <label className="sr-only" htmlFor="hero-dropoff">
               Drop-off
             </label>
-            <input id="hero-dropoff" name="dropoff" type="text" placeholder="Drop-off" autoComplete="off" className={stripInput} />
+            <input
+              id="hero-dropoff"
+              name="dropoff"
+              type="text"
+              placeholder="Drop-off"
+              autoComplete="off"
+              className={stripInput}
+            />
             <label className="sr-only" htmlFor="hero-date">
               Date
             </label>
-            <input id="hero-date" name="date" type="date" className={cn(stripInput, "text-ivory/90")} />
+            <input
+              id="hero-date"
+              name="date"
+              type="date"
+              className={cn(stripInput, "text-ivory/90")}
+            />
             <label className="sr-only" htmlFor="hero-vehicle">
               Vehicle
             </label>
@@ -113,7 +141,10 @@ export function HeroSection() {
             className="group inline-flex items-center gap-3 text-xs uppercase tracking-[0.3em] text-ivory/70 transition hover:text-gold-300"
           >
             <span className="flex h-10 w-6 items-start justify-center rounded-full border border-ivory/30 pt-2">
-              <ChevronDown className={cn("h-3 w-3 text-gold-300", !reduced && "animate-float")} aria-hidden="true" />
+              <ChevronDown
+                className={cn("h-3 w-3 text-gold-300", !reduced && "animate-float")}
+                aria-hidden="true"
+              />
             </span>
             Scroll
           </button>
@@ -125,7 +156,11 @@ export function HeroSection() {
             aria-label={paused ? "Play background video" : "Pause background video"}
             className="inline-flex h-11 items-center gap-2 rounded-full border border-white/20 bg-ink/50 px-4 text-xs uppercase tracking-[0.2em] text-ivory backdrop-blur transition hover:border-gold-500 hover:text-gold-300"
           >
-            {paused ? <Play className="h-4 w-4" aria-hidden="true" /> : <Pause className="h-4 w-4" aria-hidden="true" />}
+            {paused ? (
+              <Play className="h-4 w-4" aria-hidden="true" />
+            ) : (
+              <Pause className="h-4 w-4" aria-hidden="true" />
+            )}
             {paused ? "Play" : "Pause"}
           </button>
         </div>

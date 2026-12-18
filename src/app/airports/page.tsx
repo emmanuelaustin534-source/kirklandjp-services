@@ -37,7 +37,12 @@ export default function AirportsPage() {
           <AirportGrid />
         </Container>
       </Section>
-      <RelatedRow items={[...serviceItems(["airport-transfers"]), ...vehicleItems(["premium-sedan", "executive-sprinter"])]} />
+      <RelatedRow
+        items={[
+          ...serviceItems(["airport-transfers"]),
+          ...vehicleItems(["premium-sedan", "luxury-suv"]),
+        ]}
+      />
       <CtaBand />
     </>
   );

@@ -69,7 +69,7 @@ export const galleryItems: GalleryItem[] = [
     mediaId: "gallery-07",
     category: "events",
     aspect: "landscape",
-    caption: "Sprinter at an event",
+    caption: "Arrival at an event",
   },
 
   {

@@ -12,9 +12,9 @@ import { airportItems, serviceItems } from "@/lib/related";
 import { buildMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Our Fleet: Sedan, SUV and Sprinter",
+  title: "Our Fleet: Sedan and SUV",
   description:
-    "Licensed vehicles with professional drivers: Premium Sedan (Mercedes E-Class), Luxury SUV and Executive Sprinter (Mercedes Sprinter).",
+    "Licensed vehicles with professional drivers: Premium Sedan (Mercedes E-Class) and Luxury SUV.",
   path: "/fleet",
 });
 
@@ -35,7 +35,7 @@ export default function FleetPage() {
           <h2 id="fleet-list" className="sr-only">
             Vehicles
           </h2>
-          <ul className="grid gap-6 lg:grid-cols-3">
+          <ul className="grid gap-6 lg:grid-cols-2">
             {fleet.map((vehicle, index) => (
               <Reveal as="li" key={vehicle.slug} delay={index * 0.08}>
                 <VehicleCard vehicle={vehicle} className="aspect-[4/5]" />
@@ -44,7 +44,12 @@ export default function FleetPage() {
           </ul>
         </Container>
       </Section>
-      <RelatedRow items={[...serviceItems(["airport-transfers", "corporate-travel"]), ...airportItems(["lax"])]} />
+      <RelatedRow
+        items={[
+          ...serviceItems(["airport-transfers", "corporate-travel"]),
+          ...airportItems(["lax"]),
+        ]}
+      />
       <CtaBand />
     </>
   );
