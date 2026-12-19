@@ -8,7 +8,21 @@ import { absoluteUrl } from "@/lib/utils";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date();
-  const staticPaths = ["/", "/services", "/fleet", "/airports", "/about", "/gallery", "/reviews", "/faq", "/contact", "/book", "/privacy", "/terms"];
+  const staticPaths = [
+    "/",
+    "/services",
+    "/fleet",
+    "/airports",
+    "/about",
+    "/gallery",
+    "/reviews",
+    "/faq",
+    "/contact",
+    "/book",
+    "/privacy",
+    "/terms",
+    "/cancellation-policy",
+  ];
   const paths = [
     ...staticPaths,
     ...services.map((s) => `/services/${s.slug}`),

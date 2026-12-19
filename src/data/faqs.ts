@@ -89,7 +89,7 @@ export const faqs: Faq[] = [
     group: "changes-cancellations",
     question: "Can I change or cancel my booking?",
     answer:
-      "Contact us as early as you can if your plans change. Change and cancellation terms are confirmed when you book.", // OWNER_TO_CONFIRM
+      "Yes. Cancellations made 24 hours or more before pickup receive a full refund, and later cancellations may be partly or fully non-refundable. Please see our Cancellation Policy for the details, and contact us as early as you can if your plans change.", // OWNER_TO_CONFIRM
     suggested: true,
   },
   {
