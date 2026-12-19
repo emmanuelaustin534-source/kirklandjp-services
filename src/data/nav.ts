@@ -66,6 +66,4 @@ export const quickLinks: NavChild[] = [
 
 export const legalLinks: NavChild[] = [
   { label: "Cancellation Policy", href: "/cancellation-policy" },
-  { label: "Privacy Policy", href: "/privacy" },
-  { label: "Terms of Service", href: "/terms" },
 ];

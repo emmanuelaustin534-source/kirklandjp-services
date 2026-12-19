@@ -60,6 +60,10 @@ function image(
     size,
   };
 }
+/** Gives a photo slot a separate portrait picture for phones. The desktop picture stays as the main one. */
+function withMobile(slot: MediaSlot, mobileSrc: string): MediaSlot {
+  return { ...slot, mobileSrc };
+}
 
 function video(
   id: string,
@@ -163,12 +167,15 @@ export const media = {
     "Brand film poster (About page, lightbox)",
     "2400x1350 JPG, under 300 KB",
   ),
-  "cta-band": image(
+  "cta-band": video(
     "cta-band",
+    "/videos/cta-band.mp4",
     "/images/cta-band.jpg",
     "A black car pulls away into the evening",
     "A calm closing shot: car leaving at dusk or a door closing.",
     "Final call to action background (every page)",
+    "1920x1080 MP4 (H.264), no audio, 8 to 12 seconds, loop, under 8 MB",
+    { mobileSrc: "/videos/cta-band-mobile.mp4" },
   ),
   "testimonial-poster": image(
     "testimonial-poster",
@@ -613,7 +620,7 @@ export function expectedFiles(): {
   };
   for (const slot of mediaList) {
     add(slot.src, slot.type, slot);
-    add(slot.mobileSrc, "video", slot);
+    add(slot.mobileSrc, slot.type, slot);
     add(slot.webmSrc, "video", slot);
     add(slot.poster, "image", slot);
   }

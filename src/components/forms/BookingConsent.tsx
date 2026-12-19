@@ -23,11 +23,8 @@ export function BookingConsent() {
           className="mt-0.5 h-5 w-5 shrink-0 cursor-pointer accent-gold-500"
         />
         <span>
-          I have read and agree to the Kirkland JP Services Reservation{" "}
-          <Link href="/terms" target="_blank" className="text-gold-300 underline">
-            Terms &amp; Conditions
-          </Link>
-          , including the{" "}
+          I have read and agree to the Kirkland JP Services Reservation Terms &amp; Conditions ,
+          including the{" "}
           <Link href="/cancellation-policy" target="_blank" className="text-gold-300 underline">
             Cancellation
           </Link>

@@ -1,6 +1,11 @@
 "use client";
 
-import { BackgroundVideo, overlayClass, type OverlayKind } from "@/components/media/BackgroundVideo";
+import { useState } from "react";
+import {
+  BackgroundVideo,
+  overlayClass,
+  type OverlayKind,
+} from "@/components/media/BackgroundVideo";
 import { MediaImage } from "@/components/media/MediaImage";
 import { getMedia, type MediaId } from "@/data/media";
 import { cn } from "@/lib/utils";
@@ -35,6 +40,8 @@ export function MediaSlot({
   hideLabel = false,
 }: MediaSlotProps) {
   const slot = getMedia(id);
+  const [mobileFailed, setMobileFailed] = useState(false);
+  const mobileSrc = slot.type === "image" && !mobileFailed ? slot.mobileSrc : undefined;
 
   return (
     <div className={cn("relative overflow-hidden bg-charcoal", className)}>
@@ -48,16 +55,45 @@ export function MediaSlot({
         />
       ) : (
         <>
-          <MediaImage
-            src={slot.src}
-            alt={slot.alt}
-            label={slot.label}
-            priority={priority}
-            sizes={sizes}
-            fit={fit}
-            hideLabel={hideLabel}
-            className={imgClassName}
-          />
+          {mobileSrc ? (
+            <>
+              {/* Phones get the portrait picture. If it is missing, they fall back to the main one. */}
+              <div className="absolute inset-0 md:hidden">
+                <MediaImage
+                  src={mobileSrc}
+                  alt={slot.alt}
+                  label={slot.label}
+                  sizes="100vw"
+                  fit={fit}
+                  hideLabel={hideLabel}
+                  className={imgClassName}
+                  onFailed={() => setMobileFailed(true)}
+                />
+              </div>
+              <div className="absolute inset-0 hidden md:block">
+                <MediaImage
+                  src={slot.src}
+                  alt={slot.alt}
+                  label={slot.label}
+                  sizes={sizes}
+                  fit={fit}
+                  hideLabel={hideLabel}
+                  className={imgClassName}
+                />
+              </div>
+            </>
+          ) : (
+            <MediaImage
+              src={slot.src}
+              alt={slot.alt}
+              label={slot.label}
+              priority={priority}
+              sizes={sizes}
+              fit={fit}
+              hideLabel={hideLabel}
+              className={imgClassName}
+            />
+          )}
           {overlay !== "none" && (
             <div className={cn("pointer-events-none absolute inset-0", overlayClass[overlay])} />
           )}

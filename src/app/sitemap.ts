@@ -19,8 +19,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/faq",
     "/contact",
     "/book",
-    "/privacy",
-    "/terms",
     "/cancellation-policy",
   ];
   const paths = [
