@@ -2,13 +2,14 @@
 
 import { ArrowUpRight, ChevronDown, Pause, Play } from "lucide-react";
 import { useState } from "react";
+import { HeroSlideshow } from "@/components/home/HeroSlideshow";
 import { MediaSlot } from "@/components/media/MediaSlot";
 import { BookButton, CallButton } from "@/components/ui/Button";
 import { Reveal } from "@/components/ui/Reveal";
 import { SplitText } from "@/components/ui/SplitText";
 import { fleet } from "@/data/fleet";
 import { site } from "@/data/site";
-import { useReducedMotion } from "@/lib/env-hooks";
+import { useIsMobileViewport, useReducedMotion } from "@/lib/env-hooks";
 import { getLenis } from "@/lib/lenis-store";
 import { inputClass } from "@/components/forms/Fields";
 import { cn } from "@/lib/utils";
@@ -19,6 +20,7 @@ const stripInput = cn(inputClass, "h-12 py-0 text-sm");
 export function HeroSection() {
   const [paused, setPaused] = useState(false);
   const reduced = useReducedMotion();
+  const isMobile = useIsMobileViewport();
 
   function scrollDown() {
     const target = document.getElementById("trust");
@@ -33,14 +35,18 @@ export function HeroSection() {
       aria-label="Welcome"
       className="grain relative isolate flex min-h-[100svh] flex-col justify-end overflow-hidden bg-ink"
     >
-      <MediaSlot
-        id="hero"
-        overlay="hero"
-        priority
-        paused={paused}
-        className="absolute inset-0"
-        sizes="100vw"
-      />
+      {isMobile ? (
+        <MediaSlot
+          id="hero"
+          overlay="hero"
+          priority
+          paused={paused}
+          className="absolute inset-0"
+          sizes="100vw"
+        />
+      ) : (
+        <HeroSlideshow paused={paused} />
+      )}
       <div className="glow-gold pointer-events-none absolute -bottom-40 left-1/2 z-[2] h-[34rem] w-[70rem] max-w-full -translate-x-1/2 opacity-70" />
 
       <div className="relative z-[3] mx-auto w-full max-w-7xl px-4 pb-8 pt-[calc(var(--nav-h)+3rem)] sm:px-6 lg:px-10 lg:pb-12">
