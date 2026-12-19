@@ -118,7 +118,7 @@ export default function AboutPage() {
 
       <Section tone="ink" labelledBy="area-heading">
         <Container>
-          <div className="grid gap-12 lg:grid-cols-2">
+          <div>
             <SectionHeading
               id="area-heading"
               eyebrow="Service area"
@@ -126,22 +126,6 @@ export default function AboutPage() {
               highlight="California"
               text={site.serviceArea}
             />
-            <Reveal className="rounded-2xl border border-dashed border-gold-500/40 bg-charcoal/60 p-8">
-              <p className="text-xs font-medium uppercase tracking-[0.25em] text-gold-500">
-                Placeholder: owner story
-              </p>
-              <p className="mt-4 text-muted">
-                {/* OWNER_TO_CONFIRM: replace with the owner's own story, or remove this block. Nothing is invented here. */}
-                Add the owner&apos;s story here: who founded the company, why, and what they care
-                about. This block is a placeholder until the client provides the wording.
-              </p>
-              <p className="mt-6 text-xs font-medium uppercase tracking-[0.25em] text-gold-500">
-                Placeholder: team
-              </p>
-              <p className="mt-4 text-muted">
-                Add chauffeur names and photos here once the client confirms them.
-              </p>
-            </Reveal>
           </div>
         </Container>
       </Section>

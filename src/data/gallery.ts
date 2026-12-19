@@ -35,20 +35,7 @@ export const galleryItems: GalleryItem[] = [
     aspect: "portrait",
     caption: "A door opened with care",
   },
-  {
-    id: "g03",
-    mediaId: "gallery-03",
-    category: "airports",
-    aspect: "square",
-    caption: "Luggage loaded",
-  },
-  {
-    id: "g04",
-    mediaId: "gallery-04",
-    category: "airports",
-    aspect: "landscape",
-    caption: "Airport arrival",
-  },
+
   {
     id: "g05",
     mediaId: "gallery-05",
@@ -65,14 +52,6 @@ export const galleryItems: GalleryItem[] = [
   },
 
   {
-    id: "g07",
-    mediaId: "gallery-07",
-    category: "events",
-    aspect: "landscape",
-    caption: "Arrival at an event",
-  },
-
-  {
     id: "g09",
     mediaId: "gallery-09",
     category: "fleet",
@@ -86,21 +65,6 @@ export const galleryItems: GalleryItem[] = [
     category: "airports",
     aspect: "landscape",
     caption: "Terminal curb at dusk",
-  },
-  {
-    id: "g11",
-    mediaId: "gallery-11",
-    category: "events",
-    aspect: "portrait",
-    caption: "Your chauffeur",
-  },
-  { id: "g12", mediaId: "gallery-12", category: "fleet", aspect: "square", caption: "Detail" },
-  {
-    id: "r4",
-    mediaId: "reel-4",
-    category: "videos",
-    aspect: "landscape",
-    caption: "Reel: airport arrival",
   },
 ];
 
