@@ -6,7 +6,7 @@ import { buildMetadata } from "@/lib/seo";
 export const metadata: Metadata = buildMetadata({
   title: "Cancellation & Reservation Policy",
   description:
-    "Cancellation and refund terms for Kirkland JP Services airport transfers, point-to-point journeys and hourly charters.",
+    "Cancellation and refund terms for Kirkland JP Limo Services airport transfers, point-to-point journeys and hourly charters.",
   path: "/cancellation-policy",
 });
 

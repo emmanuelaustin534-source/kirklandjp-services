@@ -41,7 +41,7 @@ export function Preloader() {
           key="preloader"
           data-preloader
           role="status"
-          aria-label="Loading Kirkland JP Services"
+          aria-label="Loading Kirkland JP Limo Services"
           className="grain fixed inset-0 z-[300] flex flex-col items-center justify-center bg-ink"
           exit={{ opacity: 0 }}
           transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
@@ -56,7 +56,9 @@ export function Preloader() {
             <p className="font-display text-4xl font-medium tracking-wide gold-text sm:text-5xl">
               Kirkland JP
             </p>
-            <p className="mt-2 text-xs font-medium uppercase tracking-[0.5em] text-gold-500">Services</p>
+            <p className="mt-2 text-xs font-medium uppercase tracking-[0.5em] text-gold-500">
+              Limo Services
+            </p>
             <div className="mx-auto mt-8 h-px w-40 overflow-hidden bg-line">
               <motion.div
                 className="bg-gold-gradient h-full w-full origin-left"

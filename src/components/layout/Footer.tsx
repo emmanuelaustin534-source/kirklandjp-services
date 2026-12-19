@@ -70,7 +70,7 @@ export function Footer() {
                 href={site.social.facebook}
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="Kirkland JP Services on Facebook"
+                aria-label="Kirkland JP Limo Services on Facebook"
                 className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-line text-muted transition hover:border-gold-500 hover:text-gold-300"
               >
                 <FacebookIcon className="h-5 w-5" />
@@ -79,7 +79,7 @@ export function Footer() {
                 href={site.social.instagram}
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="Kirkland JP Services on Instagram"
+                aria-label="Kirkland JP Limo Services on Instagram"
                 className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-line text-muted transition hover:border-gold-500 hover:text-gold-300"
               >
                 <InstagramIcon className="h-5 w-5" />

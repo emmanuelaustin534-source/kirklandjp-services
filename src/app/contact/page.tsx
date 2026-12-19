@@ -44,7 +44,10 @@ export default function ContactPage() {
                   <Phone className="mt-1 h-5 w-5 shrink-0 text-gold-500" aria-hidden="true" />
                   <div>
                     <p className="text-xs uppercase tracking-[0.25em] text-gold-500">Phone</p>
-                    <a href={site.phone.href} className="link-underline mt-1 inline-block text-xl text-ivory">
+                    <a
+                      href={site.phone.href}
+                      className="link-underline mt-1 inline-block text-xl text-ivory"
+                    >
                       {site.phone.display}
                     </a>
                   </div>
@@ -53,7 +56,10 @@ export default function ContactPage() {
                   <Mail className="mt-1 h-5 w-5 shrink-0 text-gold-500" aria-hidden="true" />
                   <div>
                     <p className="text-xs uppercase tracking-[0.25em] text-gold-500">Email</p>
-                    <a href={`mailto:${site.email}`} className="link-underline mt-1 inline-block break-all text-xl text-ivory">
+                    <a
+                      href={`mailto:${site.email}`}
+                      className="link-underline mt-1 inline-block break-all text-xl text-ivory"
+                    >
                       {site.email}
                     </a>
                   </div>
@@ -61,7 +67,9 @@ export default function ContactPage() {
                 <li className="flex gap-4">
                   <Compass className="mt-1 h-5 w-5 shrink-0 text-gold-500" aria-hidden="true" />
                   <div>
-                    <p className="text-xs uppercase tracking-[0.25em] text-gold-500">Service area</p>
+                    <p className="text-xs uppercase tracking-[0.25em] text-gold-500">
+                      Service area
+                    </p>
                     <p className="mt-1 text-muted">{site.serviceArea}</p>
                   </div>
                 </li>
@@ -73,7 +81,7 @@ export default function ContactPage() {
                     href={site.social.facebook}
                     target="_blank"
                     rel="noopener noreferrer"
-                    aria-label="Kirkland JP Services on Facebook (opens in a new tab)"
+                    aria-label="Kirkland JP Limo Services on Facebook (opens in a new tab)"
                     className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-line text-ivory transition hover:border-gold-500 hover:text-gold-300"
                   >
                     <FacebookIcon className="h-5 w-5" />
@@ -82,7 +90,7 @@ export default function ContactPage() {
                     href={site.social.instagram}
                     target="_blank"
                     rel="noopener noreferrer"
-                    aria-label="Kirkland JP Services on Instagram (opens in a new tab)"
+                    aria-label="Kirkland JP Limo Services on Instagram (opens in a new tab)"
                     className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-line text-ivory transition hover:border-gold-500 hover:text-gold-300"
                   >
                     <InstagramIcon className="h-5 w-5" />

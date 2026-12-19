@@ -18,7 +18,7 @@ import { WhoWeAre } from "@/components/sections/WhoWeAre";
 export const metadata: Metadata = buildMetadata({
   title: "About Us",
   description:
-    "Kirkland JP Services provides premium airport transfers and private chauffeur service across California. Punctual, polished and professional.",
+    "Kirkland JP Limo Services provides premium airport transfers and private chauffeur service across California. Punctual, polished and professional.",
   path: "/about",
 });
 
@@ -48,7 +48,7 @@ export default function AboutPage() {
         eyebrow="About us"
         title="Luxury travel with comfort and class"
         highlight={["comfort", "class"]}
-        text="Kirkland JP Services provides premium airport transfers and private chauffeur service with professional drivers, luxury vehicles, and dependable service for every ride."
+        text="Kirkland JP Limo Services provides premium airport transfers and private chauffeur service with professional drivers, luxury vehicles, and dependable service for every ride."
         mediaId="about-1"
         actions={<BookButton size="lg" />}
       />

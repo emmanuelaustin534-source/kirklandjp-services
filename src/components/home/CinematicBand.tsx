@@ -21,14 +21,21 @@ export function CinematicBand() {
     >
       <Parallax amount={8}>
         <div className="slow-zoom absolute inset-0">
-          <MediaSlot id="experience-band" overlay="hero" className="absolute inset-0" sizes="100vw" />
+          <MediaSlot
+            id="experience-band"
+            overlay="hero"
+            className="absolute inset-0"
+            sizes="100vw"
+          />
         </div>
       </Parallax>
       <div aria-hidden="true" className="pointer-events-none absolute inset-0 z-[2] bg-ink/40" />
 
       <Container className="relative z-[3] py-24 text-center" size="narrow">
         <Reveal>
-          <p className="mb-5 text-xs font-medium uppercase tracking-[0.3em] text-gold-300">Our story</p>
+          <p className="mb-5 text-xs font-medium uppercase tracking-[0.3em] text-gold-300">
+            Our story
+          </p>
         </Reveal>
         <Reveal delay={0.05}>
           <h2 id="band-heading" className="text-5xl sm:text-6xl lg:text-7xl">
@@ -54,7 +61,12 @@ export function CinematicBand() {
         </Reveal>
       </Container>
 
-      <VideoModal open={open} onClose={() => setOpen(false)} mediaId="brand-film" title="Kirkland JP Services brand film" />
+      <VideoModal
+        open={open}
+        onClose={() => setOpen(false)}
+        mediaId="brand-film"
+        title="Kirkland JP Limo Services brand film"
+      />
     </section>
   );
 }

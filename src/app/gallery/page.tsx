@@ -11,7 +11,8 @@ import { buildMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = buildMetadata({
   title: "Gallery",
-  description: "Photos and short films of the Kirkland JP Services fleet, airport arrivals and special occasions.",
+  description:
+    "Photos and short films of the Kirkland JP Limo Services fleet, airport arrivals and special occasions.",
   path: "/gallery",
 });
 
@@ -35,7 +36,9 @@ export default function GalleryPage() {
           <GalleryFilter />
         </Container>
       </Section>
-      <RelatedRow items={[...vehicleItems(["premium-sedan"]), ...airportItems(["lax"]), aboutItem]} />
+      <RelatedRow
+        items={[...vehicleItems(["premium-sedan"]), ...airportItems(["lax"]), aboutItem]}
+      />
       <CtaBand />
     </>
   );

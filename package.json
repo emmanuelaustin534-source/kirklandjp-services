@@ -2,7 +2,7 @@
   "name": "kirkland-jp-services",
   "version": "1.0.0",
   "private": true,
-  "description": "Kirkland JP Services - luxury chauffeur and airport transfers across California.",
+  "description": "Kirkland JP Limo Services - luxury chauffeur and airport transfers across California.",
   "scripts": {
     "dev": "next dev",
     "build": "next build",

@@ -17,7 +17,8 @@ import { buildMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = buildMetadata({
   title: "Reviews",
-  description: "What passengers say about Kirkland JP Services: seamless, professional and always on time.",
+  description:
+    "What passengers say about Kirkland JP Limo Services: seamless, professional and always on time.",
   path: "/reviews",
 });
 
@@ -41,10 +42,17 @@ export default function ReviewsPage() {
           </h2>
           <ul className="grid gap-6 md:grid-cols-3">
             {testimonials.map((item, index) => (
-              <Reveal as="li" key={item.id} delay={index * 0.08} className="rounded-2xl border border-line bg-charcoal p-8">
+              <Reveal
+                as="li"
+                key={item.id}
+                delay={index * 0.08}
+                className="rounded-2xl border border-line bg-charcoal p-8"
+              >
                 <Quote className="h-9 w-9 text-gold-500" aria-hidden="true" strokeWidth={1.25} />
                 <Stars rating={item.rating} className="mt-5" />
-                <blockquote className="mt-5 font-display text-2xl leading-snug text-ivory">{item.quote}</blockquote>
+                <blockquote className="mt-5 font-display text-2xl leading-snug text-ivory">
+                  {item.quote}
+                </blockquote>
                 <p className="mt-6 text-sm text-muted">
                   <span className="font-medium text-ivory">{item.name}</span>
                   {item.role && <span>, {item.role}</span>}
@@ -55,7 +63,12 @@ export default function ReviewsPage() {
 
           {videoTestimonial.enabled && (
             <Reveal className="mx-auto mt-14 max-w-3xl">
-              <PlayCard posterId="testimonial-poster" videoId={videoTestimonial.mediaId} title={videoTestimonial.caption} className="aspect-video" />
+              <PlayCard
+                posterId="testimonial-poster"
+                videoId={videoTestimonial.mediaId}
+                title={videoTestimonial.caption}
+                className="aspect-video"
+              />
               <p className="mt-3 text-center text-sm text-muted">{videoTestimonial.caption}</p>
             </Reveal>
           )}
@@ -77,7 +90,7 @@ export default function ReviewsPage() {
               Send feedback
             </LinkButton>
             <a
-              href={`mailto:${site.email}?subject=${encodeURIComponent("My review of Kirkland JP Services")}`}
+              href={`mailto:${site.email}?subject=${encodeURIComponent("My review of Kirkland JP Limo Services")}`}
               className="link-underline text-sm font-medium text-gold-300"
             >
               Or email {site.email}

@@ -1,6 +1,6 @@
-# Kirkland JP Services website
+# Kirkland JP Limo Services website
 
-A black, cinematic, multi-page website for Kirkland JP Services, a luxury chauffeur and airport transfer company serving all of California.
+A black, cinematic, multi-page website for Kirkland JP Limo Services, a luxury chauffeur and airport transfer company serving all of California.
 
 - Next.js 16 (App Router), TypeScript strict, Tailwind CSS v4, Framer Motion, GSAP + ScrollTrigger, Lenis, Embla carousel
 - No 3D, no WebGL, no maps. Every visual is a real photo or video (or a placeholder for one).
@@ -55,11 +55,11 @@ Copy-Item .env.example .env.local
 
 Open `.env.local` and fill in:
 
-| Variable | What it is |
-|---|---|
-| `NEXT_PUBLIC_FORMSPREE_ID` | Create a free form at https://formspree.io and paste its ID (the part after `/f/`). |
-| `NEXT_PUBLIC_BOOKING_URL` | The booking link. Default: `https://customer.moovs.app/kirkkland-jp-services/new/info` (keep it exactly like this). |
-| `NEXT_PUBLIC_SITE_URL` | The live website address, for example `https://www.example.com`. Use `http://localhost:3000` while developing. |
+| Variable                   | What it is                                                                                                          |
+| -------------------------- | ------------------------------------------------------------------------------------------------------------------- |
+| `NEXT_PUBLIC_FORMSPREE_ID` | Create a free form at https://formspree.io and paste its ID (the part after `/f/`).                                 |
+| `NEXT_PUBLIC_BOOKING_URL`  | The booking link. Default: `https://customer.moovs.app/kirkkland-jp-services/new/info` (keep it exactly like this). |
+| `NEXT_PUBLIC_SITE_URL`     | The live website address, for example `https://www.example.com`. Use `http://localhost:3000` while developing.      |
 
 Then start the site:
 
@@ -187,111 +187,111 @@ If the client has no footage: Pexels, Pixabay, Coverr and Unsplash. The client's
 
 All files the site expects (generated from `src/data/media.ts`). A video slot also lists its poster photo.
 
-| Slot | File | Where it appears | Recommended size / what to look for |
-|---|---|---|---|
-| hero | `videos/hero.mp4` | Home page: full-screen hero background | 1920x1080 MP4 (H.264), no audio, 8 to 15 seconds, seamless loop, under 10 MB. Black sedan at dusk, a chauffeur opening a door, city lights, an airport arrival. Seamless loop. |
-| hero | `videos/hero-mobile.mp4` | Home page: full-screen hero background | 1920x1080 MP4 (H.264), no audio, 8 to 15 seconds, seamless loop, under 10 MB. Black sedan at dusk, a chauffeur opening a door, city lights, an airport arrival. Seamless loop. |
-| hero | `images/hero-poster.jpg` | Home page: full-screen hero background | 1920x1080 MP4 (H.264), no audio, 8 to 15 seconds, seamless loop, under 10 MB. Black sedan at dusk, a chauffeur opening a door, city lights, an airport arrival. Seamless loop. |
-| journey-book | `videos/journey-book.mp4` | Home page: How It Works, step 1 | 1280x720 MP4 (H.264), no audio, 5 to 8 seconds, under 6 MB. Hands on a phone choosing a ride, soft light. |
-| journey-book | `images/journey-book.jpg` | Home page: How It Works, step 1 | 1280x720 MP4 (H.264), no audio, 5 to 8 seconds, under 6 MB. Hands on a phone choosing a ride, soft light. |
-| journey-confirm | `videos/journey-confirm.mp4` | Home page: How It Works, step 2 | 1280x720 MP4 (H.264), no audio, 5 to 8 seconds, under 6 MB. A phone showing a confirmed ride, or a calm moment before the trip. |
-| journey-confirm | `images/journey-confirm.jpg` | Home page: How It Works, step 2 | 1280x720 MP4 (H.264), no audio, 5 to 8 seconds, under 6 MB. A phone showing a confirmed ride, or a calm moment before the trip. |
-| journey-chauffeur | `videos/journey-chauffeur.mp4` | Home page: How It Works, step 3 | 1280x720 MP4 (H.264), no audio, 5 to 8 seconds, under 6 MB. Chauffeur in a suit greeting a guest and opening the door. |
-| journey-chauffeur | `images/journey-chauffeur.jpg` | Home page: How It Works, step 3 | 1280x720 MP4 (H.264), no audio, 5 to 8 seconds, under 6 MB. Chauffeur in a suit greeting a guest and opening the door. |
-| experience-band | `videos/experience-band.mp4` | Home page: cinematic video band | 1920x1080 MP4 (H.264), no audio, 10 to 15 seconds, loop, under 10 MB. City lights through a car window, slow and cinematic. |
-| experience-band | `images/experience-band.jpg` | Home page: cinematic video band | 1920x1080 MP4 (H.264), no audio, 10 to 15 seconds, loop, under 10 MB. City lights through a car window, slow and cinematic. |
-| brand-film | `videos/brand-film.mp4` | Home page lightbox, About page, VideoObject schema | 1920x1080 MP4 (H.264) WITH audio, 30 to 90 seconds, under 20 MB. The brand film. Keeps its audio. 30 to 90 seconds. |
-| brand-film | `images/brand-film-poster.jpg` | Home page lightbox, About page, VideoObject schema | 1920x1080 MP4 (H.264) WITH audio, 30 to 90 seconds, under 20 MB. The brand film. Keeps its audio. 30 to 90 seconds. |
-| cta-band | `videos/cta-band.mp4` | Final call to action background (every page) | 1920x1080 MP4 (H.264), no audio, 8 to 12 seconds, loop, under 8 MB. A calm closing shot: car leaving at dusk or a door closing. |
-| cta-band | `images/cta-band.jpg` | Final call to action background (every page) | 1920x1080 MP4 (H.264), no audio, 8 to 12 seconds, loop, under 8 MB. A calm closing shot: car leaving at dusk or a door closing. |
-| testimonial-poster | `images/testimonial-poster.jpg` | Home page and Reviews page: video testimonial poster | 1600x900 JPG, under 250 KB. A still from the optional video testimonial, or a portrait of the client. |
-| testimonial-video | `videos/testimonial.mp4` | Home page and Reviews page: optional video testimonial | 1280x720 MP4 (H.264) WITH audio, 15 to 40 seconds, under 8 MB. Optional short client testimonial. Plays in a lightbox with sound. |
-| service-airport-transfers | `videos/service-airport-transfers.mp4` | Services: Airport Transfers (hover preview, page hero) | 1920x1080 MP4 (H.264), no audio, 5 to 10 seconds, under 10 MB. Traveler with luggage at the airport curb, car waiting. |
-| service-airport-transfers | `images/service-airport-transfers.jpg` | Services: Airport Transfers (hover preview, page hero) | 1920x1080 MP4 (H.264), no audio, 5 to 10 seconds, under 10 MB. Traveler with luggage at the airport curb, car waiting. |
-| service-corporate-travel | `videos/service-corporate-travel.mp4` | Services: Corporate Travel (hover preview, page hero) | 1920x1080 MP4 (H.264), no audio, 5 to 10 seconds, under 10 MB. Business passenger on a call or working in the back seat. |
-| service-corporate-travel | `images/service-corporate-travel.jpg` | Services: Corporate Travel (hover preview, page hero) | 1920x1080 MP4 (H.264), no audio, 5 to 10 seconds, under 10 MB. Business passenger on a call or working in the back seat. |
-| service-private-chauffeur | `videos/service-private-chauffeur.mp4` | Services: Private Chauffeur (hover preview, page hero) | 1920x1080 MP4 (H.264), no audio, 5 to 10 seconds, under 10 MB. Chauffeur opening the car door for a guest outside a building. |
-| service-private-chauffeur | `images/service-private-chauffeur.jpg` | Services: Private Chauffeur (hover preview, page hero) | 1920x1080 MP4 (H.264), no audio, 5 to 10 seconds, under 10 MB. Chauffeur opening the car door for a guest outside a building. |
-| service-events | `videos/service-events.mp4` | Services: Events and Special Occasions (hover preview, page hero) | 1920x1080 MP4 (H.264), no audio, 5 to 10 seconds, under 10 MB. Formal arrival: wedding, gala or a night out. |
-| service-events | `images/service-events.jpg` | Services: Events and Special Occasions (hover preview, page hero) | 1920x1080 MP4 (H.264), no audio, 5 to 10 seconds, under 10 MB. Formal arrival: wedding, gala or a night out. |
-| fleet-premium-sedan | `videos/fleet-premium-sedan.mp4` | Fleet: Premium Sedan (hover preview, page hero) | 1920x1080 MP4 (H.264), no audio, 5 to 10 seconds, under 10 MB. Sedan driving or turning at dusk. Mercedes E-Class. |
-| fleet-premium-sedan | `images/fleet-premium-sedan-cover.jpg` | Fleet: Premium Sedan (hover preview, page hero) | 1920x1080 MP4 (H.264), no audio, 5 to 10 seconds, under 10 MB. Sedan driving or turning at dusk. Mercedes E-Class. |
-| fleet-luxury-suv | `videos/fleet-luxury-suv.mp4` | Fleet: Luxury SUV (hover preview, page hero) | 1920x1080 MP4 (H.264), no audio, 5 to 10 seconds, under 10 MB. SUV driving or arriving at dusk. |
-| fleet-luxury-suv | `images/fleet-luxury-suv-cover.jpg` | Fleet: Luxury SUV (hover preview, page hero) | 1920x1080 MP4 (H.264), no audio, 5 to 10 seconds, under 10 MB. SUV driving or arriving at dusk. |
-| fleet-executive-sprinter | `videos/fleet-executive-sprinter.mp4` | Fleet: Executive Sprinter (hover preview, page hero) | 1920x1080 MP4 (H.264), no audio, 5 to 10 seconds, under 10 MB. Mercedes Sprinter arriving at an event at dusk. |
-| fleet-executive-sprinter | `images/fleet-executive-sprinter-cover.jpg` | Fleet: Executive Sprinter (hover preview, page hero) | 1920x1080 MP4 (H.264), no audio, 5 to 10 seconds, under 10 MB. Mercedes Sprinter arriving at an event at dusk. |
-| fleet-premium-sedan-1 | `images/fleet-premium-sedan-1.jpg` | Fleet: Premium Sedan gallery | 2400 px wide, JPG or WebP, under 400 KB. Side view. |
-| fleet-premium-sedan-2 | `images/fleet-premium-sedan-2.jpg` | Fleet: Premium Sedan gallery | 2400 px wide, JPG or WebP, under 400 KB. Interior, rear seats. |
-| fleet-premium-sedan-3 | `images/fleet-premium-sedan-3.jpg` | Fleet: Premium Sedan gallery | 2400 px wide, JPG or WebP, under 400 KB. Detail shot: wheel or grille. |
-| fleet-premium-sedan-4 | `images/fleet-premium-sedan-4.jpg` | Fleet: Premium Sedan gallery | 2400 px wide, JPG or WebP, under 400 KB. Luggage loading or trunk space. |
-| fleet-luxury-suv-1 | `images/fleet-luxury-suv-1.jpg` | Fleet: Luxury SUV gallery | 2400 px wide, JPG or WebP, under 400 KB. Side view. |
-| fleet-luxury-suv-2 | `images/fleet-luxury-suv-2.jpg` | Fleet: Luxury SUV gallery | 2400 px wide, JPG or WebP, under 400 KB. Interior, seating rows. |
-| fleet-luxury-suv-3 | `images/fleet-luxury-suv-3.jpg` | Fleet: Luxury SUV gallery | 2400 px wide, JPG or WebP, under 400 KB. Detail shot: wheel or grille. |
-| fleet-luxury-suv-4 | `images/fleet-luxury-suv-4.jpg` | Fleet: Luxury SUV gallery | 2400 px wide, JPG or WebP, under 400 KB. Luggage space or family loading. |
-| fleet-executive-sprinter-1 | `images/fleet-executive-sprinter-1.jpg` | Fleet: Executive Sprinter gallery | 2400 px wide, JPG or WebP, under 400 KB. Side view. |
-| fleet-executive-sprinter-2 | `images/fleet-executive-sprinter-2.jpg` | Fleet: Executive Sprinter gallery | 2400 px wide, JPG or WebP, under 400 KB. Interior, group seating. |
-| fleet-executive-sprinter-3 | `images/fleet-executive-sprinter-3.jpg` | Fleet: Executive Sprinter gallery | 2400 px wide, JPG or WebP, under 400 KB. Detail shot: wheel, grille or seats. |
-| fleet-executive-sprinter-4 | `images/fleet-executive-sprinter-4.jpg` | Fleet: Executive Sprinter gallery | 2400 px wide, JPG or WebP, under 400 KB. A group arriving or boarding. |
-| airport-ambient | `videos/airport-ambient.mp4` | Airports grid hover preview, airport pages hero | 1920x1080 MP4 (H.264), no audio, 6 to 10 seconds, under 8 MB. Optional default airport clip: terminal at dusk, lights, traffic. Used on any airport card without its own clip. |
-| airport-ambient | `images/airport-ambient.jpg` | Airports grid hover preview, airport pages hero | 1920x1080 MP4 (H.264), no audio, 6 to 10 seconds, under 8 MB. Optional default airport clip: terminal at dusk, lights, traffic. Used on any airport card without its own clip. |
-| airport-lax | `images/airport-lax.jpg` | Airports grid, LAX page | 2400 px wide, JPG or WebP, under 400 KB. The LAX sign or terminal at dusk or evening. |
-| airport-vny | `images/airport-vny.jpg` | Airports grid, VNY page | 2400 px wide, JPG or WebP, under 400 KB. The Van Nuys private-aviation terminal. |
-| airport-sna | `images/airport-sna.jpg` | Airports grid, SNA page | 2400 px wide, JPG or WebP, under 400 KB. The John Wayne terminal at dusk. |
-| airport-lgb | `images/airport-lgb.jpg` | Airports grid, LGB page | 2400 px wide, JPG or WebP, under 400 KB. The Long Beach terminal or sign, evening light. |
-| airport-bur | `images/airport-bur.jpg` | Airports grid, BUR page | 2400 px wide, JPG or WebP, under 400 KB. The Hollywood Burbank terminal or sign, evening light. |
-| airport-san | `images/airport-san.jpg` | Airports grid, SAN page | 2400 px wide, JPG or WebP, under 400 KB. The San Diego terminal or skyline approach, dusk. |
-| airport-psp | `images/airport-psp.jpg` | Airports grid, PSP page | 2400 px wide, JPG or WebP, under 400 KB. The Palm Springs terminal with mountains, golden hour or dusk. |
-| about-1 | `images/about-1.jpg` | About page | 2400 px wide, JPG or WebP, under 400 KB. Chauffeur in a suit beside the vehicle. |
-| about-2 | `images/about-2.jpg` | About page | 2400 px wide, JPG or WebP, under 400 KB. Luggage loading. |
-| about-3 | `images/about-3.jpg` | About page | 2400 px wide, JPG or WebP, under 400 KB. City lights through a car window. |
-| reel-1 | `videos/reel-1.mp4` | Gallery preview and Gallery page (Videos) | 1080x1350 or 1080x1920 MP4 (H.264), no audio, 5 to 10 seconds, under 5 MB. Short vertical or square reel, 5 to 10 seconds. |
-| reel-1 | `images/reel-1.jpg` | Gallery preview and Gallery page (Videos) | 1080x1350 or 1080x1920 MP4 (H.264), no audio, 5 to 10 seconds, under 5 MB. Short vertical or square reel, 5 to 10 seconds. |
-| reel-2 | `videos/reel-2.mp4` | Gallery page (Videos) | 1080x1350 or 1080x1920 MP4 (H.264), no audio, 5 to 10 seconds, under 5 MB. Short vertical or square reel, 5 to 10 seconds. |
-| reel-2 | `images/reel-2.jpg` | Gallery page (Videos) | 1080x1350 or 1080x1920 MP4 (H.264), no audio, 5 to 10 seconds, under 5 MB. Short vertical or square reel, 5 to 10 seconds. |
-| reel-3 | `videos/reel-3.mp4` | Gallery preview and Gallery page (Videos) | 1080x1350 or 1080x1920 MP4 (H.264), no audio, 5 to 10 seconds, under 5 MB. Short vertical or square reel, 5 to 10 seconds. |
-| reel-3 | `images/reel-3.jpg` | Gallery preview and Gallery page (Videos) | 1080x1350 or 1080x1920 MP4 (H.264), no audio, 5 to 10 seconds, under 5 MB. Short vertical or square reel, 5 to 10 seconds. |
-| reel-4 | `videos/reel-4.mp4` | Gallery page (Videos) | 1080x1350 or 1080x1920 MP4 (H.264), no audio, 5 to 10 seconds, under 5 MB. Short vertical or square reel, 5 to 10 seconds. |
-| reel-4 | `images/reel-4.jpg` | Gallery page (Videos) | 1080x1350 or 1080x1920 MP4 (H.264), no audio, 5 to 10 seconds, under 5 MB. Short vertical or square reel, 5 to 10 seconds. |
-| gallery-01 | `images/gallery-01.jpg` | Gallery | 2400 px wide, JPG or WebP, under 400 KB. Fleet hero shot at dusk. |
-| gallery-02 | `images/gallery-02.jpg` | Gallery | 2400 px wide, JPG or WebP, under 400 KB. A door opening. |
-| gallery-03 | `images/gallery-03.jpg` | Gallery | 2400 px wide, JPG or WebP, under 400 KB. Luggage loading. |
-| gallery-04 | `images/gallery-04.jpg` | Gallery | 2400 px wide, JPG or WebP, under 400 KB. Airport arrival. |
-| gallery-05 | `images/gallery-05.jpg` | Gallery | 2400 px wide, JPG or WebP, under 400 KB. City lights through a car window. |
-| gallery-06 | `images/gallery-06.jpg` | Gallery | 2400 px wide, JPG or WebP, under 400 KB. SUV at a hotel entrance. |
-| gallery-07 | `images/gallery-07.jpg` | Gallery | 2400 px wide, JPG or WebP, under 400 KB. Sprinter at an event. |
-| gallery-08 | `images/gallery-08.jpg` | Gallery | 2400 px wide, JPG or WebP, under 400 KB. Gala or wedding arrival. |
-| gallery-09 | `images/gallery-09.jpg` | Gallery | 2400 px wide, JPG or WebP, under 400 KB. Interior detail. |
-| gallery-10 | `images/gallery-10.jpg` | Gallery | 2400 px wide, JPG or WebP, under 400 KB. Terminal curb at dusk. |
-| gallery-11 | `images/gallery-11.jpg` | Gallery | 2400 px wide, JPG or WebP, under 400 KB. Chauffeur portrait. |
-| gallery-12 | `images/gallery-12.jpg` | Gallery | 2400 px wide, JPG or WebP, under 400 KB. Detail shot. |
-| og-default | `images/og-default.jpg` | Open Graph and Twitter default image | 1200x630 JPG, under 200 KB. A strong wide image for link previews. |
-| logo | `images/logo.svg` | Navbar, footer, preloader | SVG preferred, transparent background. Gold logo for dark backgrounds. A text wordmark ships by default. Replace with the client's logo. |
-| logo-light | `images/logo-light.svg` | Alternate logo for light surfaces and print | SVG preferred, transparent background. Ivory version of the logo. A text wordmark ships by default. |
+| Slot                       | File                                        | Where it appears                                                  | Recommended size / what to look for                                                                                                                                            |
+| -------------------------- | ------------------------------------------- | ----------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| hero                       | `videos/hero.mp4`                           | Home page: full-screen hero background                            | 1920x1080 MP4 (H.264), no audio, 8 to 15 seconds, seamless loop, under 10 MB. Black sedan at dusk, a chauffeur opening a door, city lights, an airport arrival. Seamless loop. |
+| hero                       | `videos/hero-mobile.mp4`                    | Home page: full-screen hero background                            | 1920x1080 MP4 (H.264), no audio, 8 to 15 seconds, seamless loop, under 10 MB. Black sedan at dusk, a chauffeur opening a door, city lights, an airport arrival. Seamless loop. |
+| hero                       | `images/hero-poster.jpg`                    | Home page: full-screen hero background                            | 1920x1080 MP4 (H.264), no audio, 8 to 15 seconds, seamless loop, under 10 MB. Black sedan at dusk, a chauffeur opening a door, city lights, an airport arrival. Seamless loop. |
+| journey-book               | `videos/journey-book.mp4`                   | Home page: How It Works, step 1                                   | 1280x720 MP4 (H.264), no audio, 5 to 8 seconds, under 6 MB. Hands on a phone choosing a ride, soft light.                                                                      |
+| journey-book               | `images/journey-book.jpg`                   | Home page: How It Works, step 1                                   | 1280x720 MP4 (H.264), no audio, 5 to 8 seconds, under 6 MB. Hands on a phone choosing a ride, soft light.                                                                      |
+| journey-confirm            | `videos/journey-confirm.mp4`                | Home page: How It Works, step 2                                   | 1280x720 MP4 (H.264), no audio, 5 to 8 seconds, under 6 MB. A phone showing a confirmed ride, or a calm moment before the trip.                                                |
+| journey-confirm            | `images/journey-confirm.jpg`                | Home page: How It Works, step 2                                   | 1280x720 MP4 (H.264), no audio, 5 to 8 seconds, under 6 MB. A phone showing a confirmed ride, or a calm moment before the trip.                                                |
+| journey-chauffeur          | `videos/journey-chauffeur.mp4`              | Home page: How It Works, step 3                                   | 1280x720 MP4 (H.264), no audio, 5 to 8 seconds, under 6 MB. Chauffeur in a suit greeting a guest and opening the door.                                                         |
+| journey-chauffeur          | `images/journey-chauffeur.jpg`              | Home page: How It Works, step 3                                   | 1280x720 MP4 (H.264), no audio, 5 to 8 seconds, under 6 MB. Chauffeur in a suit greeting a guest and opening the door.                                                         |
+| experience-band            | `videos/experience-band.mp4`                | Home page: cinematic video band                                   | 1920x1080 MP4 (H.264), no audio, 10 to 15 seconds, loop, under 10 MB. City lights through a car window, slow and cinematic.                                                    |
+| experience-band            | `images/experience-band.jpg`                | Home page: cinematic video band                                   | 1920x1080 MP4 (H.264), no audio, 10 to 15 seconds, loop, under 10 MB. City lights through a car window, slow and cinematic.                                                    |
+| brand-film                 | `videos/brand-film.mp4`                     | Home page lightbox, About page, VideoObject schema                | 1920x1080 MP4 (H.264) WITH audio, 30 to 90 seconds, under 20 MB. The brand film. Keeps its audio. 30 to 90 seconds.                                                            |
+| brand-film                 | `images/brand-film-poster.jpg`              | Home page lightbox, About page, VideoObject schema                | 1920x1080 MP4 (H.264) WITH audio, 30 to 90 seconds, under 20 MB. The brand film. Keeps its audio. 30 to 90 seconds.                                                            |
+| cta-band                   | `videos/cta-band.mp4`                       | Final call to action background (every page)                      | 1920x1080 MP4 (H.264), no audio, 8 to 12 seconds, loop, under 8 MB. A calm closing shot: car leaving at dusk or a door closing.                                                |
+| cta-band                   | `images/cta-band.jpg`                       | Final call to action background (every page)                      | 1920x1080 MP4 (H.264), no audio, 8 to 12 seconds, loop, under 8 MB. A calm closing shot: car leaving at dusk or a door closing.                                                |
+| testimonial-poster         | `images/testimonial-poster.jpg`             | Home page and Reviews page: video testimonial poster              | 1600x900 JPG, under 250 KB. A still from the optional video testimonial, or a portrait of the client.                                                                          |
+| testimonial-video          | `videos/testimonial.mp4`                    | Home page and Reviews page: optional video testimonial            | 1280x720 MP4 (H.264) WITH audio, 15 to 40 seconds, under 8 MB. Optional short client testimonial. Plays in a lightbox with sound.                                              |
+| service-airport-transfers  | `videos/service-airport-transfers.mp4`      | Services: Airport Transfers (hover preview, page hero)            | 1920x1080 MP4 (H.264), no audio, 5 to 10 seconds, under 10 MB. Traveler with luggage at the airport curb, car waiting.                                                         |
+| service-airport-transfers  | `images/service-airport-transfers.jpg`      | Services: Airport Transfers (hover preview, page hero)            | 1920x1080 MP4 (H.264), no audio, 5 to 10 seconds, under 10 MB. Traveler with luggage at the airport curb, car waiting.                                                         |
+| service-corporate-travel   | `videos/service-corporate-travel.mp4`       | Services: Corporate Travel (hover preview, page hero)             | 1920x1080 MP4 (H.264), no audio, 5 to 10 seconds, under 10 MB. Business passenger on a call or working in the back seat.                                                       |
+| service-corporate-travel   | `images/service-corporate-travel.jpg`       | Services: Corporate Travel (hover preview, page hero)             | 1920x1080 MP4 (H.264), no audio, 5 to 10 seconds, under 10 MB. Business passenger on a call or working in the back seat.                                                       |
+| service-private-chauffeur  | `videos/service-private-chauffeur.mp4`      | Services: Private Chauffeur (hover preview, page hero)            | 1920x1080 MP4 (H.264), no audio, 5 to 10 seconds, under 10 MB. Chauffeur opening the car door for a guest outside a building.                                                  |
+| service-private-chauffeur  | `images/service-private-chauffeur.jpg`      | Services: Private Chauffeur (hover preview, page hero)            | 1920x1080 MP4 (H.264), no audio, 5 to 10 seconds, under 10 MB. Chauffeur opening the car door for a guest outside a building.                                                  |
+| service-events             | `videos/service-events.mp4`                 | Services: Events and Special Occasions (hover preview, page hero) | 1920x1080 MP4 (H.264), no audio, 5 to 10 seconds, under 10 MB. Formal arrival: wedding, gala or a night out.                                                                   |
+| service-events             | `images/service-events.jpg`                 | Services: Events and Special Occasions (hover preview, page hero) | 1920x1080 MP4 (H.264), no audio, 5 to 10 seconds, under 10 MB. Formal arrival: wedding, gala or a night out.                                                                   |
+| fleet-premium-sedan        | `videos/fleet-premium-sedan.mp4`            | Fleet: Premium Sedan (hover preview, page hero)                   | 1920x1080 MP4 (H.264), no audio, 5 to 10 seconds, under 10 MB. Sedan driving or turning at dusk. Mercedes E-Class.                                                             |
+| fleet-premium-sedan        | `images/fleet-premium-sedan-cover.jpg`      | Fleet: Premium Sedan (hover preview, page hero)                   | 1920x1080 MP4 (H.264), no audio, 5 to 10 seconds, under 10 MB. Sedan driving or turning at dusk. Mercedes E-Class.                                                             |
+| fleet-luxury-suv           | `videos/fleet-luxury-suv.mp4`               | Fleet: Luxury SUV (hover preview, page hero)                      | 1920x1080 MP4 (H.264), no audio, 5 to 10 seconds, under 10 MB. SUV driving or arriving at dusk.                                                                                |
+| fleet-luxury-suv           | `images/fleet-luxury-suv-cover.jpg`         | Fleet: Luxury SUV (hover preview, page hero)                      | 1920x1080 MP4 (H.264), no audio, 5 to 10 seconds, under 10 MB. SUV driving or arriving at dusk.                                                                                |
+| fleet-executive-sprinter   | `videos/fleet-executive-sprinter.mp4`       | Fleet: Executive Sprinter (hover preview, page hero)              | 1920x1080 MP4 (H.264), no audio, 5 to 10 seconds, under 10 MB. Mercedes Sprinter arriving at an event at dusk.                                                                 |
+| fleet-executive-sprinter   | `images/fleet-executive-sprinter-cover.jpg` | Fleet: Executive Sprinter (hover preview, page hero)              | 1920x1080 MP4 (H.264), no audio, 5 to 10 seconds, under 10 MB. Mercedes Sprinter arriving at an event at dusk.                                                                 |
+| fleet-premium-sedan-1      | `images/fleet-premium-sedan-1.jpg`          | Fleet: Premium Sedan gallery                                      | 2400 px wide, JPG or WebP, under 400 KB. Side view.                                                                                                                            |
+| fleet-premium-sedan-2      | `images/fleet-premium-sedan-2.jpg`          | Fleet: Premium Sedan gallery                                      | 2400 px wide, JPG or WebP, under 400 KB. Interior, rear seats.                                                                                                                 |
+| fleet-premium-sedan-3      | `images/fleet-premium-sedan-3.jpg`          | Fleet: Premium Sedan gallery                                      | 2400 px wide, JPG or WebP, under 400 KB. Detail shot: wheel or grille.                                                                                                         |
+| fleet-premium-sedan-4      | `images/fleet-premium-sedan-4.jpg`          | Fleet: Premium Sedan gallery                                      | 2400 px wide, JPG or WebP, under 400 KB. Luggage loading or trunk space.                                                                                                       |
+| fleet-luxury-suv-1         | `images/fleet-luxury-suv-1.jpg`             | Fleet: Luxury SUV gallery                                         | 2400 px wide, JPG or WebP, under 400 KB. Side view.                                                                                                                            |
+| fleet-luxury-suv-2         | `images/fleet-luxury-suv-2.jpg`             | Fleet: Luxury SUV gallery                                         | 2400 px wide, JPG or WebP, under 400 KB. Interior, seating rows.                                                                                                               |
+| fleet-luxury-suv-3         | `images/fleet-luxury-suv-3.jpg`             | Fleet: Luxury SUV gallery                                         | 2400 px wide, JPG or WebP, under 400 KB. Detail shot: wheel or grille.                                                                                                         |
+| fleet-luxury-suv-4         | `images/fleet-luxury-suv-4.jpg`             | Fleet: Luxury SUV gallery                                         | 2400 px wide, JPG or WebP, under 400 KB. Luggage space or family loading.                                                                                                      |
+| fleet-executive-sprinter-1 | `images/fleet-executive-sprinter-1.jpg`     | Fleet: Executive Sprinter gallery                                 | 2400 px wide, JPG or WebP, under 400 KB. Side view.                                                                                                                            |
+| fleet-executive-sprinter-2 | `images/fleet-executive-sprinter-2.jpg`     | Fleet: Executive Sprinter gallery                                 | 2400 px wide, JPG or WebP, under 400 KB. Interior, group seating.                                                                                                              |
+| fleet-executive-sprinter-3 | `images/fleet-executive-sprinter-3.jpg`     | Fleet: Executive Sprinter gallery                                 | 2400 px wide, JPG or WebP, under 400 KB. Detail shot: wheel, grille or seats.                                                                                                  |
+| fleet-executive-sprinter-4 | `images/fleet-executive-sprinter-4.jpg`     | Fleet: Executive Sprinter gallery                                 | 2400 px wide, JPG or WebP, under 400 KB. A group arriving or boarding.                                                                                                         |
+| airport-ambient            | `videos/airport-ambient.mp4`                | Airports grid hover preview, airport pages hero                   | 1920x1080 MP4 (H.264), no audio, 6 to 10 seconds, under 8 MB. Optional default airport clip: terminal at dusk, lights, traffic. Used on any airport card without its own clip. |
+| airport-ambient            | `images/airport-ambient.jpg`                | Airports grid hover preview, airport pages hero                   | 1920x1080 MP4 (H.264), no audio, 6 to 10 seconds, under 8 MB. Optional default airport clip: terminal at dusk, lights, traffic. Used on any airport card without its own clip. |
+| airport-lax                | `images/airport-lax.jpg`                    | Airports grid, LAX page                                           | 2400 px wide, JPG or WebP, under 400 KB. The LAX sign or terminal at dusk or evening.                                                                                          |
+| airport-vny                | `images/airport-vny.jpg`                    | Airports grid, VNY page                                           | 2400 px wide, JPG or WebP, under 400 KB. The Van Nuys private-aviation terminal.                                                                                               |
+| airport-sna                | `images/airport-sna.jpg`                    | Airports grid, SNA page                                           | 2400 px wide, JPG or WebP, under 400 KB. The John Wayne terminal at dusk.                                                                                                      |
+| airport-lgb                | `images/airport-lgb.jpg`                    | Airports grid, LGB page                                           | 2400 px wide, JPG or WebP, under 400 KB. The Long Beach terminal or sign, evening light.                                                                                       |
+| airport-bur                | `images/airport-bur.jpg`                    | Airports grid, BUR page                                           | 2400 px wide, JPG or WebP, under 400 KB. The Hollywood Burbank terminal or sign, evening light.                                                                                |
+| airport-san                | `images/airport-san.jpg`                    | Airports grid, SAN page                                           | 2400 px wide, JPG or WebP, under 400 KB. The San Diego terminal or skyline approach, dusk.                                                                                     |
+| airport-psp                | `images/airport-psp.jpg`                    | Airports grid, PSP page                                           | 2400 px wide, JPG or WebP, under 400 KB. The Palm Springs terminal with mountains, golden hour or dusk.                                                                        |
+| about-1                    | `images/about-1.jpg`                        | About page                                                        | 2400 px wide, JPG or WebP, under 400 KB. Chauffeur in a suit beside the vehicle.                                                                                               |
+| about-2                    | `images/about-2.jpg`                        | About page                                                        | 2400 px wide, JPG or WebP, under 400 KB. Luggage loading.                                                                                                                      |
+| about-3                    | `images/about-3.jpg`                        | About page                                                        | 2400 px wide, JPG or WebP, under 400 KB. City lights through a car window.                                                                                                     |
+| reel-1                     | `videos/reel-1.mp4`                         | Gallery preview and Gallery page (Videos)                         | 1080x1350 or 1080x1920 MP4 (H.264), no audio, 5 to 10 seconds, under 5 MB. Short vertical or square reel, 5 to 10 seconds.                                                     |
+| reel-1                     | `images/reel-1.jpg`                         | Gallery preview and Gallery page (Videos)                         | 1080x1350 or 1080x1920 MP4 (H.264), no audio, 5 to 10 seconds, under 5 MB. Short vertical or square reel, 5 to 10 seconds.                                                     |
+| reel-2                     | `videos/reel-2.mp4`                         | Gallery page (Videos)                                             | 1080x1350 or 1080x1920 MP4 (H.264), no audio, 5 to 10 seconds, under 5 MB. Short vertical or square reel, 5 to 10 seconds.                                                     |
+| reel-2                     | `images/reel-2.jpg`                         | Gallery page (Videos)                                             | 1080x1350 or 1080x1920 MP4 (H.264), no audio, 5 to 10 seconds, under 5 MB. Short vertical or square reel, 5 to 10 seconds.                                                     |
+| reel-3                     | `videos/reel-3.mp4`                         | Gallery preview and Gallery page (Videos)                         | 1080x1350 or 1080x1920 MP4 (H.264), no audio, 5 to 10 seconds, under 5 MB. Short vertical or square reel, 5 to 10 seconds.                                                     |
+| reel-3                     | `images/reel-3.jpg`                         | Gallery preview and Gallery page (Videos)                         | 1080x1350 or 1080x1920 MP4 (H.264), no audio, 5 to 10 seconds, under 5 MB. Short vertical or square reel, 5 to 10 seconds.                                                     |
+| reel-4                     | `videos/reel-4.mp4`                         | Gallery page (Videos)                                             | 1080x1350 or 1080x1920 MP4 (H.264), no audio, 5 to 10 seconds, under 5 MB. Short vertical or square reel, 5 to 10 seconds.                                                     |
+| reel-4                     | `images/reel-4.jpg`                         | Gallery page (Videos)                                             | 1080x1350 or 1080x1920 MP4 (H.264), no audio, 5 to 10 seconds, under 5 MB. Short vertical or square reel, 5 to 10 seconds.                                                     |
+| gallery-01                 | `images/gallery-01.jpg`                     | Gallery                                                           | 2400 px wide, JPG or WebP, under 400 KB. Fleet hero shot at dusk.                                                                                                              |
+| gallery-02                 | `images/gallery-02.jpg`                     | Gallery                                                           | 2400 px wide, JPG or WebP, under 400 KB. A door opening.                                                                                                                       |
+| gallery-03                 | `images/gallery-03.jpg`                     | Gallery                                                           | 2400 px wide, JPG or WebP, under 400 KB. Luggage loading.                                                                                                                      |
+| gallery-04                 | `images/gallery-04.jpg`                     | Gallery                                                           | 2400 px wide, JPG or WebP, under 400 KB. Airport arrival.                                                                                                                      |
+| gallery-05                 | `images/gallery-05.jpg`                     | Gallery                                                           | 2400 px wide, JPG or WebP, under 400 KB. City lights through a car window.                                                                                                     |
+| gallery-06                 | `images/gallery-06.jpg`                     | Gallery                                                           | 2400 px wide, JPG or WebP, under 400 KB. SUV at a hotel entrance.                                                                                                              |
+| gallery-07                 | `images/gallery-07.jpg`                     | Gallery                                                           | 2400 px wide, JPG or WebP, under 400 KB. Sprinter at an event.                                                                                                                 |
+| gallery-08                 | `images/gallery-08.jpg`                     | Gallery                                                           | 2400 px wide, JPG or WebP, under 400 KB. Gala or wedding arrival.                                                                                                              |
+| gallery-09                 | `images/gallery-09.jpg`                     | Gallery                                                           | 2400 px wide, JPG or WebP, under 400 KB. Interior detail.                                                                                                                      |
+| gallery-10                 | `images/gallery-10.jpg`                     | Gallery                                                           | 2400 px wide, JPG or WebP, under 400 KB. Terminal curb at dusk.                                                                                                                |
+| gallery-11                 | `images/gallery-11.jpg`                     | Gallery                                                           | 2400 px wide, JPG or WebP, under 400 KB. Chauffeur portrait.                                                                                                                   |
+| gallery-12                 | `images/gallery-12.jpg`                     | Gallery                                                           | 2400 px wide, JPG or WebP, under 400 KB. Detail shot.                                                                                                                          |
+| og-default                 | `images/og-default.jpg`                     | Open Graph and Twitter default image                              | 1200x630 JPG, under 200 KB. A strong wide image for link previews.                                                                                                             |
+| logo                       | `images/logo.svg`                           | Navbar, footer, preloader                                         | SVG preferred, transparent background. Gold logo for dark backgrounds. A text wordmark ships by default. Replace with the client's logo.                                       |
+| logo-light                 | `images/logo-light.svg`                     | Alternate logo for light surfaces and print                       | SVG preferred, transparent background. Ivory version of the logo. A text wordmark ships by default.                                                                            |
 
 ## How to edit content
 
 All content lives in typed files in `src/data`. Components only read from them.
 
-| To change | Edit |
-|---|---|
-| Phone, email, booking link, social links, service area, hero text, closing call to action, blog on/off | `src/data/site.ts` (the blog switch is `features.blog`) |
-| Phone number shown on the site and the `tel:` link | `site.phone` in `src/data/site.ts` (keep `display`, `href` and `e164` matching) |
-| Email and the `mailto:` link | `site.email` in `src/data/site.ts` |
-| Booking link | `NEXT_PUBLIC_BOOKING_URL` in `.env.local` (or the default in `src/data/site.ts`) |
-| Menu and footer links | `src/data/nav.ts` (service, fleet and airport links are built automatically) |
-| Photos and videos | `src/data/media.ts` |
-| Services (text, best vehicles, relevant airports, FAQs) | `src/data/services.ts` |
-| Vehicles (name, passengers, luggage, features) | `src/data/fleet.ts` |
-| Airports (name, intro, destinations, neighbours, SEO text) | `src/data/airports.ts` |
-| How It Works steps | `src/data/steps.ts` |
-| Reviews | `src/data/testimonials.ts` |
-| FAQ | `src/data/faqs.ts` |
-| Trust strip and "Why choose us" | `src/data/highlights.ts` |
-| Gallery | `src/data/gallery.ts` |
-| Blog posts | `src/data/posts.ts` |
-| Privacy and Terms text | `src/app/privacy/page.tsx` and `src/app/terms/page.tsx` |
-| About page text | `src/app/about/page.tsx` |
-| Colors | `src/app/globals.css`, in the `@theme` block (the only place) |
+| To change                                                                                              | Edit                                                                             |
+| ------------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------- |
+| Phone, email, booking link, social links, service area, hero text, closing call to action, blog on/off | `src/data/site.ts` (the blog switch is `features.blog`)                          |
+| Phone number shown on the site and the `tel:` link                                                     | `site.phone` in `src/data/site.ts` (keep `display`, `href` and `e164` matching)  |
+| Email and the `mailto:` link                                                                           | `site.email` in `src/data/site.ts`                                               |
+| Booking link                                                                                           | `NEXT_PUBLIC_BOOKING_URL` in `.env.local` (or the default in `src/data/site.ts`) |
+| Menu and footer links                                                                                  | `src/data/nav.ts` (service, fleet and airport links are built automatically)     |
+| Photos and videos                                                                                      | `src/data/media.ts`                                                              |
+| Services (text, best vehicles, relevant airports, FAQs)                                                | `src/data/services.ts`                                                           |
+| Vehicles (name, passengers, luggage, features)                                                         | `src/data/fleet.ts`                                                              |
+| Airports (name, intro, destinations, neighbours, SEO text)                                             | `src/data/airports.ts`                                                           |
+| How It Works steps                                                                                     | `src/data/steps.ts`                                                              |
+| Reviews                                                                                                | `src/data/testimonials.ts`                                                       |
+| FAQ                                                                                                    | `src/data/faqs.ts`                                                               |
+| Trust strip and "Why choose us"                                                                        | `src/data/highlights.ts`                                                         |
+| Gallery                                                                                                | `src/data/gallery.ts`                                                            |
+| Blog posts                                                                                             | `src/data/posts.ts`                                                              |
+| Privacy and Terms text                                                                                 | `src/app/privacy/page.tsx` and `src/app/terms/page.tsx`                          |
+| About page text                                                                                        | `src/app/about/page.tsx`                                                         |
+| Colors                                                                                                 | `src/app/globals.css`, in the `@theme` block (the only place)                    |
 
 ### Add an airport
 
@@ -330,7 +330,7 @@ Everything below was written by the developer, not taken from the client's curre
 - **Brand film upload date** for search engines (`src/lib/seo.ts`).
 - **Homepage lines** "Calm. Elegant. On time." and the short band text (`src/components/home/CinematicBand.tsx`).
 - **Photos**: the client's current site has airport and service photos. They may be reused only if the client confirms they own them.
-- **Brand name**: the current site says both "Kirkland JP Services" and "Kirkland JP Limo Services". This site uses "Kirkland JP Services" everywhere.
+- **Brand name**: the current site says both "Kirkland JP Limo Services" and "Kirkland JP Limo Services". This site uses "Kirkland JP Limo Services" everywhere.
 - **Booking link**: the URL contains `kirkkland` with three k's, exactly as the client gave it. It is the real link, so keep it, but confirm it works.
 
 ### Problems on the old site that are fixed here
