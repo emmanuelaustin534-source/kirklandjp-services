@@ -612,11 +612,19 @@ export const media = {
   ),
   logo: image(
     "logo",
-    "/images/logo.svg",
+    "/images/logo.png",
     "Kirkland JP Services logo",
-    "Gold logo for dark backgrounds. A text wordmark ships by default. Replace with the client's logo.",
-    "Navbar, footer, preloader",
-    "SVG preferred, transparent background",
+    "Wordmark (KIRKLAND JP SERVICES) for the top menu, on a transparent background.",
+    "Navbar and mobile menu",
+    "About 1000 px wide PNG, transparent background",
+  ),
+  "logo-full": image(
+    "logo-full",
+    "/images/logo-full.png",
+    "Kirkland JP Services logo with car, city skyline and tagline",
+    "Full logo with the car emblem and tagline, on a transparent background.",
+    "Footer",
+    "About 900 px wide PNG, transparent background",
   ),
   "logo-light": image(
     "logo-light",

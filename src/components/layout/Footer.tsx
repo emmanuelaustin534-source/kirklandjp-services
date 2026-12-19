@@ -37,7 +37,7 @@ export function Footer() {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-10">
         <div className="grid gap-12 lg:grid-cols-12">
           <div className="lg:col-span-4">
-            <Logo />
+            <Logo variant="full" />
             <p className="mt-6 max-w-sm text-sm leading-relaxed text-muted">{site.description}</p>
             <p className="mt-4 flex items-start gap-2 text-sm text-muted">
               <Compass className="mt-0.5 h-4 w-4 shrink-0 text-gold-500" aria-hidden="true" />
