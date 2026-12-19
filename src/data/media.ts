@@ -163,14 +163,12 @@ export const media = {
     "Brand film poster (About page, lightbox)",
     "2400x1350 JPG, under 300 KB",
   ),
-  "cta-band": video(
+  "cta-band": image(
     "cta-band",
-    "/videos/cta-band.mp4",
     "/images/cta-band.jpg",
     "A black car pulls away into the evening",
     "A calm closing shot: car leaving at dusk or a door closing.",
     "Final call to action background (every page)",
-    "1920x1080 MP4 (H.264), no audio, 8 to 12 seconds, loop, under 8 MB",
   ),
   "testimonial-poster": image(
     "testimonial-poster",
